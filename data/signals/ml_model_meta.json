@@ -1,35 +1,35 @@
 {
-  "generado_en": "2026-11-27 20:54:36",
+  "generado_en": "2026-11-28 19:44:04",
   "modelo": "RandomForest-Binary",
   "lag_days": 5,
   "forward_days": 2,
-  "n_train": 2842,
+  "n_train": 2841,
   "n_features": 102,
-  "cv_accuracy": 0.5328,
-  "cv_std": 0.0296,
+  "cv_accuracy": 0.5332,
+  "cv_std": 0.024,
   "top_features": {
-    "dxy_chg_lag5": 0.0235,
-    "btc_vol10": 0.0217,
-    "onchain_active_addr_chg": 0.0199,
-    "wti_chg_lag1": 0.0189,
-    "btc_rsi14": 0.0187,
-    "nasdaq_chg_lag3": 0.0185,
-    "corr_btc_sp500_20d": 0.0177,
-    "eurusd_chg_lag1": 0.0173,
-    "sp500_chg_lag2": 0.017,
-    "wti_chg_lag5": 0.0169
+    "onchain_active_addr_chg": 0.0223,
+    "dxy_chg_lag5": 0.02,
+    "btc_vol10": 0.0191,
+    "wti_chg_lag1": 0.018,
+    "nasdaq_chg_lag3": 0.018,
+    "eurusd_chg_lag2": 0.0171,
+    "wti_chg_lag5": 0.0166,
+    "btc_rsi14": 0.0166,
+    "nasdaq_chg_lag1": 0.0165,
+    "onchain_active_addr_chg_lag1": 0.0157
   },
   "target_threshold": 0.5,
   "distribucion_clases": {
-    "1": 1562,
+    "1": 1561,
     "-1": 1280
   },
   "prediccion_hoy": {
-    "direccion": "Bajista",
-    "valor_pred": -1,
+    "direccion": "Alcista",
+    "valor_pred": 1,
     "probabilidades": {
-      "-1": 0.5308,
-      "1": 0.4692
+      "-1": 0.4926,
+      "1": 0.5074
     },
     "confianza_ml": 1
   }

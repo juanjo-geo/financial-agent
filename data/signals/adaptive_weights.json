@@ -1,50 +1,50 @@
 {
-  "generado_en": "2026-11-27 20:53:28",
+  "generado_en": "2026-11-28 19:43:25",
   "window_days": 30,
   "center_acc": 0.55,
   "pesos": {
     "brent": {
       "multiplicador": 1.3829,
       "accuracy_reciente": 0.8667,
-      "accuracy_global": 0.6736,
+      "accuracy_global": 0.6746,
       "n_reciente": 30,
-      "n_total": 337,
+      "n_total": 338,
       "fuente": "rolling_30d",
       "estado": "Confiable — peso aumentado"
     },
     "btc": {
       "multiplicador": 1.4018,
       "accuracy_reciente": 0.9,
-      "accuracy_global": 0.65,
+      "accuracy_global": 0.651,
       "n_reciente": 30,
-      "n_total": 340,
+      "n_total": 341,
       "fuente": "rolling_30d",
       "estado": "Confiable — peso aumentado"
     },
     "dxy": {
       "multiplicador": 1.4433,
       "accuracy_reciente": 1.0,
-      "accuracy_global": 0.9733,
+      "accuracy_global": 0.9734,
       "n_reciente": 30,
-      "n_total": 337,
+      "n_total": 338,
       "fuente": "rolling_30d",
       "estado": "Confiable — peso aumentado"
     },
     "usdcop": {
-      "multiplicador": 1.3073,
-      "accuracy_reciente": 0.7667,
-      "accuracy_global": 0.7559,
+      "multiplicador": 1.2752,
+      "accuracy_reciente": 0.7333,
+      "accuracy_global": 0.7537,
       "n_reciente": 30,
-      "n_total": 340,
+      "n_total": 341,
       "fuente": "rolling_30d",
       "estado": "Confiable — peso aumentado"
     },
     "gold": {
       "multiplicador": 1.3073,
       "accuracy_reciente": 0.7667,
-      "accuracy_global": 0.6884,
+      "accuracy_global": 0.6893,
       "n_reciente": 30,
-      "n_total": 337,
+      "n_total": 338,
       "fuente": "rolling_30d",
       "estado": "Confiable — peso aumentado"
     }

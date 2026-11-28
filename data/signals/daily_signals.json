@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-11-27",
-  "generado_en": "2026-11-27 20:53:24",
+  "fecha": "2026-11-28",
+  "generado_en": "2026-11-28 19:43:22",
   "senales": {
     "riesgo_macro": "Medio",
     "sesgo_mercado": "Risk-off",
-    "presion_inflacionaria": "Neutral",
+    "presion_inflacionaria": "Alcista",
     "presion_cop": "Neutral",
     "conviccion": 8
   },
@@ -12,15 +12,15 @@
     "driver_principal": "El WTI avanzo +12.5%, en linea con presiones en el mercado de crudo liviano.",
     "driver_secundario": "BTC_VOLUME registro un avance de +6.9% en la sesion.",
     "lectura_cruzada": "El entorno de la sesion parece inclinarse hacia aversion al riesgo, con senales de cautela en activos de mayor volatilidad. La preferencia por oro sobre Bitcoin podria estar indicando busqueda de refugio en activos mas tradicionales frente a mayor percepcion de incertidumbre.",
-    "cierre_ejecutivo": "El entorno macro se presenta con un nivel de riesgo moderado, con senales mixtas que aconsejan seguimiento cercano. Sin senales inflacionarias ni cambiarias dominantes, el escenario para Colombia se mantiene en un rango de incertidumbre manejable. Las senales presentan una conviccion 8/10, por lo que la narrativa descrita parece robusta con la informacion disponible hoy."
+    "cierre_ejecutivo": "El entorno macro se presenta con un nivel de riesgo moderado, con senales mixtas que aconsejan seguimiento cercano. La presion inflacionaria sugiere que los bancos centrales podrian mantener una postura restrictiva por mas tiempo del esperado. Las senales presentan una conviccion 8/10, por lo que la narrativa descrita parece robusta con la informacion disponible hoy."
   },
   "scores_internos": {
     "riesgo_score": 1.5,
     "sesgo_risk_on": 1.0,
     "sesgo_risk_off": 3.0,
-    "inflacion_score": 1.0,
-    "cop_score": -0.5,
-    "conviccion_razon": "8 indicador(es) con movimiento significativo"
+    "inflacion_score": 2.5,
+    "cop_score": 1.5,
+    "conviccion_razon": "6 indicador(es) con movimiento significativo"
   },
   "factores": {
     "riesgo": {
@@ -29,19 +29,19 @@
       "sp500_up": -0.3
     },
     "inflacion": {
+      "brent_mild": 1.5,
       "gold_hedge": 0.8,
       "silver_down": -0.3,
       "news_petroleo_alta": 0.5
     },
     "cop": {
       "dxy_mild": 0.5,
-      "usdcop_direct_down": -2.0,
       "news_colombia_alta": 1.0
     },
     "sesgo": {
-      "btc": "Risk-off +1 (BTC -1.8%)",
+      "btc": "Risk-off +1 (BTC -1.4%)",
       "sp500": "Risk-on +1 (SP500 +0.7%)",
-      "gold": "Risk-off +1.5 (Oro +1.7%)",
+      "gold": "Risk-off +1.5 (Oro +1.8%)",
       "news": "Risk-off +0.5 (noticias apetito_riesgo)"
     }
   },
@@ -49,21 +49,21 @@
     "inflacion": 1,
     "dolar": 3,
     "cripto": 3,
-    "colombia": 3,
     "petroleo": 3,
+    "colombia": 3,
     "apetito_riesgo": 3
   },
   "variaciones_mercado": {
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
-    "brent": 0.2981,
-    "btc": -1.3043,
+    "brent": 0.9947,
+    "btc": -0.9863,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
-    "dxy": 0.2032,
+    "dxy": 0.1734,
     "eurusd": -0.4272004358978313,
     "global_inflation_proxy": 0.0,
-    "gold": 1.3454,
+    "gold": 1.3731,
     "googl": 1.6667244074483507,
     "meta": 0.8074003702988811,
     "msft": 0.96676745696868,
@@ -73,15 +73,15 @@
     "silver": -3.5728611223828968,
     "sp500": 0.7433295908440843,
     "tsla": 0.2452289053218746,
-    "usdcop": -1.5615,
+    "usdcop": 0.2778,
     "wti": 12.515168936486138
   },
   "ml_prediccion": {
-    "direccion_btc_manana": "Bajista",
+    "direccion_btc_manana": "Alcista",
     "confianza_ml": 1,
     "probabilidades": {
-      "-1": 0.5308,
-      "1": 0.4692
+      "-1": 0.4926,
+      "1": 0.5074
     },
     "cv_accuracy_modelo": 53.3,
     "modelo": "RandomForest-Binary",

@@ -1,0 +1,106 @@
+{
+  "fecha": "2026-11-28",
+  "generado_en": "2026-11-28 19:43:57",
+  "predicciones": {
+    "brent": {
+      "direccion_24h": "Alcista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 7,
+      "confianza_calibrada": 7,
+      "razon": "La tendencia de 7d (+0.55%/dia) es positiva y apunta a continuacion alcista.",
+      "_slope_pct_dia": 0.546,
+      "_momentum_pct": 0.9947,
+      "_trend_score": 1.092,
+      "_momentum_score": 0.497,
+      "_signal_score": 0.7,
+      "_total_score": 0.785,
+      "_n_puntos_7d": 8,
+      "_calibration_factor": 0.9653,
+      "_weights_used": {
+        "trend": 0.3779,
+        "momentum": 0.3111,
+        "signals": 0.311
+      }
+    },
+    "btc": {
+      "direccion_24h": "Bajista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 7,
+      "confianza_calibrada": 7,
+      "razon": "El sesgo de mercado (Risk-off) y el riesgo macro (Medio) sugieren presion bajista para activos especulativos.",
+      "_slope_pct_dia": -0.226,
+      "_momentum_pct": -0.9863,
+      "_trend_score": -0.452,
+      "_momentum_score": -0.493,
+      "_signal_score": -2.1,
+      "_total_score": -0.977,
+      "_n_puntos_7d": 8,
+      "_calibration_factor": 0.9653,
+      "_weights_used": {
+        "trend": 0.3779,
+        "momentum": 0.3111,
+        "signals": 0.311
+      }
+    },
+    "dxy": {
+      "direccion_24h": "Alcista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 5,
+      "confianza_calibrada": 6,
+      "razon": "Las senales del dia (sesgo Risk-off, riesgo Medio) podrian reflejar continuacion alcista.",
+      "_slope_pct_dia": 0.0093,
+      "_momentum_pct": 0.1734,
+      "_trend_score": 0.019,
+      "_momentum_score": 0.087,
+      "_signal_score": 1.3,
+      "_total_score": 0.438,
+      "_n_puntos_7d": 8,
+      "_calibration_factor": 1.2081,
+      "_weights_used": {
+        "trend": 0.3779,
+        "momentum": 0.3111,
+        "signals": 0.311
+      }
+    },
+    "usdcop": {
+      "direccion_24h": "Alcista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 7,
+      "confianza_calibrada": 7,
+      "razon": "La tendencia de 7d (+0.31%/dia) es positiva y apunta a continuacion alcista.",
+      "_slope_pct_dia": 0.3112,
+      "_momentum_pct": 0.2778,
+      "_trend_score": 0.622,
+      "_momentum_score": 0.139,
+      "_signal_score": 0.8,
+      "_total_score": 0.527,
+      "_n_puntos_7d": 8,
+      "_calibration_factor": 0.9653,
+      "_weights_used": {
+        "trend": 0.3779,
+        "momentum": 0.3111,
+        "signals": 0.311
+      }
+    },
+    "gold": {
+      "direccion_24h": "Alcista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 9,
+      "confianza_calibrada": 10,
+      "razon": "La tendencia de 7d (+0.52%/dia) es positiva y apunta a continuacion alcista.",
+      "_slope_pct_dia": 0.5183,
+      "_momentum_pct": 1.3731,
+      "_trend_score": 1.037,
+      "_momentum_score": 0.687,
+      "_signal_score": 1.5,
+      "_total_score": 1.072,
+      "_n_puntos_7d": 8,
+      "_calibration_factor": 1.0875,
+      "_weights_used": {
+        "trend": 0.3779,
+        "momentum": 0.3111,
+        "signals": 0.311
+      }
+    }
+  }
+}

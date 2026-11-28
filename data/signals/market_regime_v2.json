@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-11-27",
-  "generado_en": "2026-11-27 20:53:25",
+  "fecha": "2026-11-28",
+  "generado_en": "2026-11-28 19:43:23",
   "regime": "CRISIS",
   "scores": {
     "INFLACIONARIO": 10,
@@ -16,13 +16,13 @@
   "descripcion": "El mercado exhibe comportamiento de aversion al riesgo generalizada. Multiples activos registran caidas simultaneas, lo que sugiere un episodio de desapalancamiento o shock de liquidez.",
   "trend_summary": {
     "brent": {
-      "avg_pct_dia": -0.076,
-      "volatilidad": 1.937,
+      "avg_pct_dia": -0.001,
+      "volatilidad": 1.957,
       "n_dias": 14
     },
     "btc": {
-      "avg_pct_dia": -0.947,
-      "volatilidad": 2.005,
+      "avg_pct_dia": -0.761,
+      "volatilidad": 1.867,
       "n_dias": 14
     },
     "dxy": {
@@ -31,13 +31,13 @@
       "n_dias": 14
     },
     "gold": {
-      "avg_pct_dia": -1.133,
-      "volatilidad": 1.619,
+      "avg_pct_dia": -1.04,
+      "volatilidad": 1.719,
       "n_dias": 14
     },
     "usdcop": {
-      "avg_pct_dia": 0.364,
-      "volatilidad": 1.336,
+      "avg_pct_dia": 0.384,
+      "volatilidad": 1.332,
       "n_dias": 14
     }
   },
