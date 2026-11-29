@@ -1,13 +1,13 @@
 {
-  "generado_en": "2026-11-28 19:44:04",
-  "fecha": "2026-11-28",
+  "generado_en": "2026-11-29 20:09:49",
+  "fecha": "2026-11-29",
   "direccion": "Alcista",
   "valor_pred": 1,
   "probabilidades": {
-    "-1": 0.4926,
-    "1": 0.5074
+    "-1": 0.4954,
+    "1": 0.5046
   },
   "confianza_ml": 1,
-  "cv_accuracy": 0.5332,
+  "cv_accuracy": 0.5319,
   "modelo": "RandomForest-Binary"
 }
