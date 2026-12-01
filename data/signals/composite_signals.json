@@ -1,13 +1,13 @@
 {
-  "fecha": "2026-11-29",
-  "generado_en": "2026-11-29 20:08:42",
+  "fecha": "2026-12-01",
+  "generado_en": "2026-12-01 01:28:09",
   "n_activas": 0,
   "activas": [],
   "variaciones": {
-    "brent": 0.2981,
-    "btc": 1.7882,
-    "dxy": 0.1734,
-    "usdcop": -0.9962,
-    "gold": 1.3454
+    "brent": 0.2159,
+    "btc": -0.4192,
+    "dxy": 0.0048,
+    "usdcop": 0.0,
+    "gold": -0.4599
   }
 }
