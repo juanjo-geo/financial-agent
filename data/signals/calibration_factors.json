@@ -1,18 +1,18 @@
 {
-  "fecha": "2026-12-01",
-  "generado_en": "2026-12-01 01:28:09",
-  "total_predicciones": 1701,
+  "fecha": "2026-12-02",
+  "generado_en": "2026-12-02 10:25:17",
+  "total_predicciones": 1706,
   "bandas": {
     "1-3": {
-      "n": 330,
-      "acierto_real": 0.9424,
+      "n": 332,
+      "acierto_real": 0.9428,
       "acierto_esperado": 0.45,
-      "factor": 2.0943,
+      "factor": 2.095,
       "status": "Subconfiado",
       "suficientes_datos": true
     },
     "4-6": {
-      "n": 904,
+      "n": 907,
       "acierto_real": 0.6648,
       "acierto_esperado": 0.55,
       "factor": 1.2088,
