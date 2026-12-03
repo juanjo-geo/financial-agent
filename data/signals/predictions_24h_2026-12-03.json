@@ -1,0 +1,106 @@
+{
+  "fecha": "2026-12-03",
+  "generado_en": "2026-12-03 14:45:32",
+  "predicciones": {
+    "brent": {
+      "direccion_24h": "Bajista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 7,
+      "confianza_calibrada": 7,
+      "razon": "La presion inflacionaria (Bajista) y el sesgo (Risk-off) apuntan a presion bajista para el petroleo.",
+      "_slope_pct_dia": 0.0353,
+      "_momentum_pct": -2.1971,
+      "_trend_score": 0.071,
+      "_momentum_score": -1.099,
+      "_signal_score": -1.7,
+      "_total_score": -0.846,
+      "_n_puntos_7d": 7,
+      "_calibration_factor": 0.9714,
+      "_weights_used": {
+        "trend": 0.3769,
+        "momentum": 0.3103,
+        "signals": 0.3128
+      }
+    },
+    "btc": {
+      "direccion_24h": "Bajista",
+      "magnitud_esperada": "Significativa",
+      "confianza": 9,
+      "confianza_calibrada": 10,
+      "razon": "La tendencia de 7d (-1.50%/dia) es negativa y apunta a presion bajista.",
+      "_slope_pct_dia": -1.4959,
+      "_momentum_pct": -10.6421,
+      "_trend_score": -2.992,
+      "_momentum_score": -3.0,
+      "_signal_score": -1.8,
+      "_total_score": -2.622,
+      "_n_puntos_7d": 7,
+      "_calibration_factor": 1.0882,
+      "_weights_used": {
+        "trend": 0.3769,
+        "momentum": 0.3103,
+        "signals": 0.3128
+      }
+    },
+    "dxy": {
+      "direccion_24h": "Alcista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 7,
+      "confianza_calibrada": 7,
+      "razon": "Las senales del dia (sesgo Risk-off, riesgo Medio) podrian reflejar continuacion alcista.",
+      "_slope_pct_dia": 0.1913,
+      "_momentum_pct": 0.1774,
+      "_trend_score": 0.383,
+      "_momentum_score": 0.089,
+      "_signal_score": 1.0,
+      "_total_score": 0.485,
+      "_n_puntos_7d": 7,
+      "_calibration_factor": 0.9714,
+      "_weights_used": {
+        "trend": 0.3769,
+        "momentum": 0.3103,
+        "signals": 0.3128
+      }
+    },
+    "usdcop": {
+      "direccion_24h": "Alcista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 6,
+      "confianza_calibrada": 7,
+      "razon": "La presion COP (Alcista USD/COP) junto al sesgo (Risk-off) sugieren continuacion alcista en el par.",
+      "_slope_pct_dia": -0.2864,
+      "_momentum_pct": 1.2519,
+      "_trend_score": -0.573,
+      "_momentum_score": 0.626,
+      "_signal_score": 2.6,
+      "_total_score": 0.792,
+      "_n_puntos_7d": 7,
+      "_calibration_factor": 1.2088,
+      "_weights_used": {
+        "trend": 0.3769,
+        "momentum": 0.3103,
+        "signals": 0.3128
+      }
+    },
+    "gold": {
+      "direccion_24h": "Alcista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 9,
+      "confianza_calibrada": 10,
+      "razon": "La tendencia de 7d (+0.53%/dia) es positiva y apunta a continuacion alcista.",
+      "_slope_pct_dia": 0.5277,
+      "_momentum_pct": 2.7122,
+      "_trend_score": 1.055,
+      "_momentum_score": 1.356,
+      "_signal_score": 0.7,
+      "_total_score": 1.038,
+      "_n_puntos_7d": 7,
+      "_calibration_factor": 1.0882,
+      "_weights_used": {
+        "trend": 0.3769,
+        "momentum": 0.3103,
+        "signals": 0.3128
+      }
+    }
+  }
+}
