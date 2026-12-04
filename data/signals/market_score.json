@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-03",
-  "generado_en": "2026-12-03 14:45:00",
-  "score": 51,
-  "label": "Senales claras",
-  "color": "#2563EB",
-  "narrative": "Las senales son legibles: regimen CRISIS con sesgo Risk-off. Existen algunas contradicciones entre componentes que moderan la conviccion.",
+  "fecha": "2026-12-04",
+  "generado_en": "2026-12-04 20:30:56",
+  "score": 48,
+  "label": "Visibilidad moderada",
+  "color": "#E65100",
+  "narrative": "Visibilidad parcial. Regimen INFLACIONARIO pero con senales mixtas (sesgo Risk-off, riesgo Medio). Se recomienda cautela.",
   "componentes": {
     "claridad_regimen": {
-      "pts": 3.0,
-      "desc": "Regimen CRISIS (confianza +12pts)",
+      "pts": 0.0,
+      "desc": "Regimen INFLACIONARIO (confianza +0pts)",
       "max": 25
     },
     "conviccion_senales": {
@@ -17,8 +17,8 @@
       "max": 20
     },
     "coherencia_pred": {
-      "pts": 19.2,
-      "desc": "Conf. calibrada media 7.7/10 (3 activos)",
+      "pts": 20.5,
+      "desc": "Conf. calibrada media 8.2/10 (5 activos)",
       "max": 25
     },
     "senales_compuestas": {
@@ -27,8 +27,8 @@
       "max": 15
     },
     "estabilidad_macro": {
-      "pts": 12.4,
-      "desc": "Regime change 17/100 (Estable)",
+      "pts": 11.2,
+      "desc": "Regime change 25/100 (Estable)",
       "max": 15
     }
   }

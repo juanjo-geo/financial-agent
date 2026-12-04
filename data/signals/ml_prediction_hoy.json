@@ -1,13 +1,13 @@
 {
-  "generado_en": "2026-12-03 14:45:40",
-  "fecha": "2026-12-03",
-  "direccion": "Alcista",
-  "valor_pred": 1,
+  "generado_en": "2026-12-04 20:31:46",
+  "fecha": "2026-12-04",
+  "direccion": "Bajista",
+  "valor_pred": -1,
   "probabilidades": {
-    "-1": 0.4995,
-    "1": 0.5005
+    "-1": 0.5017,
+    "1": 0.4983
   },
   "confianza_ml": 1,
-  "cv_accuracy": 0.5336,
+  "cv_accuracy": 0.5307,
   "modelo": "RandomForest-Binary"
 }
