@@ -1,52 +1,67 @@
 {
-  "fecha": "2026-12-04",
-  "generado_en": "2026-12-04 20:30:54",
-  "score": 25.0,
-  "nivel": "Estable",
-  "tipo_cambio": "Gradual",
+  "fecha": "2026-12-05",
+  "generado_en": "2026-12-05 20:04:34",
+  "score": 33.8,
+  "nivel": "Transicion",
+  "tipo_cambio": "Abrupto",
   "alerta": false,
   "direccion": "Deterioro",
   "transiciones": [
-    {
-      "dimension": "riesgo_macro",
-      "dimension_label": "Riesgo Macro",
-      "de": "Bajo",
-      "a": "Medio",
-      "score_parcial": 12.27,
-      "peso_dimension": 30
-    },
     {
       "dimension": "sesgo_mercado",
       "dimension_label": "Sesgo de Mercado",
       "de": "Mixto",
       "a": "Risk-off",
-      "score_parcial": 10.0,
+      "score_parcial": 15.0,
       "peso_dimension": 30
+    },
+    {
+      "dimension": "riesgo_macro",
+      "dimension_label": "Riesgo Macro",
+      "de": "Bajo",
+      "a": "Medio",
+      "score_parcial": 10.91,
+      "peso_dimension": 30
+    },
+    {
+      "dimension": "presion_inflacionaria",
+      "dimension_label": "Presion Inflacionaria",
+      "de": "Neutral",
+      "a": "Neutral",
+      "score_parcial": 4.55,
+      "peso_dimension": 20
+    },
+    {
+      "dimension": "presion_cop",
+      "dimension_label": "Presion COP",
+      "de": "Neutral",
+      "a": "Neutral",
+      "score_parcial": 3.33,
+      "peso_dimension": 20
     }
   ],
-  "descripcion": "Se observa una transicion gradual en el regimen macro: Riesgo Macro transita de Bajo hacia Medio. El entorno de riesgo parece estar deteriorandose. El movimiento es moderado; seguimiento recomendado en proximas sesiones.",
+  "descripcion": "Se detecta un cambio abrupto en el regimen macro: Sesgo de Mercado transita de Mixto hacia Risk-off. El entorno de riesgo parece estar deteriorandose. El movimiento es moderado; seguimiento recomendado en proximas sesiones.",
   "scores_por_dim": {
-    "sesgo_mercado": 10.0,
-    "riesgo_macro": 12.27,
-    "presion_inflacionaria": 0.3,
-    "presion_cop": 2.42
+    "sesgo_mercado": 15.0,
+    "riesgo_macro": 10.91,
+    "presion_inflacionaria": 4.55,
+    "presion_cop": 3.33
   },
   "recientes": {
-    "sesgo_mercado": 0.667,
+    "sesgo_mercado": 1.0,
     "riesgo_macro": 1.0,
-    "presion_inflacionaria": 0.333,
+    "presion_inflacionaria": 0.0,
     "presion_cop": 0.333
   },
   "baselines": {
     "sesgo_mercado": 0.0,
-    "riesgo_macro": 0.182,
-    "presion_inflacionaria": 0.364,
-    "presion_cop": 0.091
+    "riesgo_macro": 0.273,
+    "presion_inflacionaria": 0.455,
+    "presion_cop": 0.0
   },
   "n_dias_analizados": 14,
   "series": {
     "sesgo_mercado": [
-      "Mixto",
       "Risk-on",
       "Risk-on",
       "Mixto",
@@ -58,6 +73,7 @@
       "Mixto",
       "Mixto",
       "Mixto",
+      "Risk-off",
       "Risk-off",
       "Risk-off"
     ],
@@ -68,17 +84,16 @@
       "Bajo",
       "Bajo",
       "Bajo",
-      "Bajo",
       "Medio",
       "Medio",
       "Bajo",
       "Bajo",
+      "Medio",
       "Medio",
       "Medio",
       "Medio"
     ],
     "presion_inflacionaria": [
-      "Neutral",
       "Neutral",
       "Neutral",
       "Neutral",
@@ -91,10 +106,10 @@
       "Neutral",
       "Alcista",
       "Bajista",
-      "Alcista"
+      "Alcista",
+      "Neutral"
     ],
     "presion_cop": [
-      "Alcista USD/COP",
       "Neutral",
       "Neutral",
       "Alcista USD/COP",
@@ -107,6 +122,7 @@
       "Neutral",
       "Neutral",
       "Alcista USD/COP",
+      "Neutral",
       "Neutral"
     ]
   }

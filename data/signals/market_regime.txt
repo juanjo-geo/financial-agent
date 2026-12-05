@@ -1,29 +1,29 @@
 MARKET REGIME REPORT
 ------------------------------
-Generado: 2026-12-04 20:30:53
+Generado: 2026-12-05 20:04:32
 
 REGÍMENES DETECTADOS
 ------------------------------
 - Risk Off
-- EM FX Relief
+- Energy Disinflation
 
 EXPLICACIÓN
 ------------------------------
 - Bitcoin cae con fuerza, indicando menor apetito por riesgo.
-- USD/COP cae, señal de alivio relativo para la moneda colombiana.
+- El petróleo cae, reduciendo presión inflacionaria vía energía.
 
 SEÑALES BASE
 ------------------------------
 - AAPL: 0.21% | up | none
 - AMZN: 1.36% | up | low
-- BRENT: 1.41% | up | low
-- BTC: -9.36% | down | high
+- BRENT: -1.35% | down | low
+- BTC: -4.77% | down | medium
 - BTC_VOLUME: 6.91% | up | high
 - COPPER: -0.84% | down | none
-- DXY: -0.20% | down | none
+- DXY: -0.21% | down | none
 - EURUSD: -0.43% | down | none
 - GLOBAL_INFLATION_PROXY: 0.00% | flat | none
-- GOLD: 1.39% | up | low
+- GOLD: 0.64% | up | low
 - GOOGL: 1.67% | up | low
 - META: 0.81% | up | none
 - MSFT: 0.97% | up | none
@@ -33,5 +33,5 @@ SEÑALES BASE
 - SILVER: -3.57% | down | medium
 - SP500: 0.74% | up | none
 - TSLA: 0.25% | up | none
-- USDCOP: -0.88% | down | low
+- USDCOP: 0.00% | up | none
 - WTI: 12.52% | up | high

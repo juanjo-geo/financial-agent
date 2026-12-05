@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-04",
-  "generado_en": "2026-12-04 20:30:56",
-  "score": 48,
+  "fecha": "2026-12-05",
+  "generado_en": "2026-12-05 20:04:35",
+  "score": 50,
   "label": "Visibilidad moderada",
   "color": "#E65100",
-  "narrative": "Visibilidad parcial. Regimen INFLACIONARIO pero con senales mixtas (sesgo Risk-off, riesgo Medio). Se recomienda cautela.",
+  "narrative": "Visibilidad parcial. Regimen LATERAL pero con senales mixtas (sesgo Risk-off, riesgo Medio). Se recomienda cautela.",
   "componentes": {
     "claridad_regimen": {
-      "pts": 0.0,
-      "desc": "Regimen INFLACIONARIO (confianza +0pts)",
+      "pts": 2.5,
+      "desc": "Regimen LATERAL (confianza +10pts)",
       "max": 25
     },
     "conviccion_senales": {
@@ -17,8 +17,8 @@
       "max": 20
     },
     "coherencia_pred": {
-      "pts": 20.5,
-      "desc": "Conf. calibrada media 8.2/10 (5 activos)",
+      "pts": 21.2,
+      "desc": "Conf. calibrada media 8.5/10 (4 activos)",
       "max": 25
     },
     "senales_compuestas": {
@@ -27,8 +27,8 @@
       "max": 15
     },
     "estabilidad_macro": {
-      "pts": 11.2,
-      "desc": "Regime change 25/100 (Estable)",
+      "pts": 9.9,
+      "desc": "Regime change 34/100 (Transicion)",
       "max": 15
     }
   }
