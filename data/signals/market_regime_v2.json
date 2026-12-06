@@ -1,41 +1,42 @@
 {
-  "fecha": "2026-12-05",
-  "generado_en": "2026-12-05 20:04:34",
-  "regime": "LATERAL",
+  "fecha": "2026-12-06",
+  "generado_en": "2026-12-06 20:04:31",
+  "regime": "INFLACIONARIO",
   "scores": {
-    "INFLACIONARIO": 50,
+    "INFLACIONARIO": 75,
     "RISK-ON": 10,
     "CRISIS": 44,
     "LATERAL": 60
   },
-  "confianza": 10,
+  "confianza": 15,
   "drivers": [
-    "3 activos laterales"
+    "Brent +0.65%/dia",
+    "Oro +0.30%/dia"
   ],
-  "descripcion": "El mercado no muestra una direccion clara. Los movimientos de precio son contenidos y sin tendencia definida, lo que indica consolidacion o espera de un catalizador.",
+  "descripcion": "El mercado muestra señales de presion inflacionaria. El petroleo y los metales preciosos registran tendencias alcistas que suelen preceder incrementos en expectativas de inflacion.",
   "trend_summary": {
     "brent": {
-      "avg_pct_dia": 0.746,
-      "volatilidad": 1.667,
+      "avg_pct_dia": 0.646,
+      "volatilidad": 1.746,
       "n_dias": 14
     },
     "btc": {
-      "avg_pct_dia": -1.663,
-      "volatilidad": 3.791,
+      "avg_pct_dia": -1.21,
+      "volatilidad": 4.515,
       "n_dias": 14
     },
     "dxy": {
-      "avg_pct_dia": 0.006,
-      "volatilidad": 0.22,
+      "avg_pct_dia": -0.004,
+      "volatilidad": 0.226,
       "n_dias": 14
     },
     "gold": {
-      "avg_pct_dia": 0.017,
-      "volatilidad": 1.768,
+      "avg_pct_dia": 0.295,
+      "volatilidad": 1.52,
       "n_dias": 14
     },
     "usdcop": {
-      "avg_pct_dia": -0.062,
+      "avg_pct_dia": -0.063,
       "volatilidad": 1.142,
       "n_dias": 14
     }

@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-05",
-  "generado_en": "2026-12-05 20:04:35",
-  "score": 50,
-  "label": "Visibilidad moderada",
-  "color": "#E65100",
-  "narrative": "Visibilidad parcial. Regimen LATERAL pero con senales mixtas (sesgo Risk-off, riesgo Medio). Se recomienda cautela.",
+  "fecha": "2026-12-06",
+  "generado_en": "2026-12-06 20:04:32",
+  "score": 55,
+  "label": "Senales claras",
+  "color": "#2563EB",
+  "narrative": "Las senales son legibles: regimen INFLACIONARIO con sesgo Risk-on. Existen algunas contradicciones entre componentes que moderan la conviccion.",
   "componentes": {
     "claridad_regimen": {
-      "pts": 2.5,
-      "desc": "Regimen LATERAL (confianza +10pts)",
+      "pts": 3.8,
+      "desc": "Regimen INFLACIONARIO (confianza +15pts)",
       "max": 25
     },
     "conviccion_senales": {
@@ -27,8 +27,8 @@
       "max": 15
     },
     "estabilidad_macro": {
-      "pts": 9.9,
-      "desc": "Regime change 34/100 (Transicion)",
+      "pts": 13.8,
+      "desc": "Regime change 8/100 (Estable)",
       "max": 15
     }
   }

@@ -1,15 +1,15 @@
 MARKET REGIME REPORT
 ------------------------------
-Generado: 2026-12-05 20:04:32
+Generado: 2026-12-06 20:04:28
 
 REGÍMENES DETECTADOS
 ------------------------------
-- Risk Off
+- Risk Appetite
 - Energy Disinflation
 
 EXPLICACIÓN
 ------------------------------
-- Bitcoin cae con fuerza, indicando menor apetito por riesgo.
+- Bitcoin sube, señal de apetito por riesgo y demanda especulativa.
 - El petróleo cae, reduciendo presión inflacionaria vía energía.
 
 SEÑALES BASE
@@ -17,7 +17,7 @@ SEÑALES BASE
 - AAPL: 0.21% | up | none
 - AMZN: 1.36% | up | low
 - BRENT: -1.35% | down | low
-- BTC: -4.77% | down | medium
+- BTC: 8.38% | up | high
 - BTC_VOLUME: 6.91% | up | high
 - COPPER: -0.84% | down | none
 - DXY: -0.21% | down | none
@@ -33,5 +33,5 @@ SEÑALES BASE
 - SILVER: -3.57% | down | medium
 - SP500: 0.74% | up | none
 - TSLA: 0.25% | up | none
-- USDCOP: 0.00% | up | none
+- USDCOP: 0.00% | flat | none
 - WTI: 12.52% | up | high

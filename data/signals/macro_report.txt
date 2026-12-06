@@ -1,11 +1,11 @@
 MACRO MARKET REPORT
 -------------------------
-Generado: 2026-12-05 20:04:32.424097
+Generado: 2026-12-06 20:04:28.305904
 
 AAPL | 0.21% | up | none
 AMZN | 1.36% | up | low
 BRENT | -1.35% | down | low
-BTC | -4.77% | down | medium
+BTC | 8.38% | up | high
 BTC_VOLUME | 6.91% | up | high
 COPPER | -0.84% | down | none
 DXY | -0.21% | down | none
@@ -21,11 +21,10 @@ NVDA | 2.46% | up | medium
 SILVER | -3.57% | down | medium
 SP500 | 0.74% | up | none
 TSLA | 0.25% | up | none
-USDCOP | 0.00% | up | none
+USDCOP | 0.00% | flat | none
 WTI | 12.52% | up | high
 
 INTERPRETACIÓN MACRO
 -------------------------
 - El petróleo cae, reduciendo presiones inflacionarias energéticas.
-- Bitcoin cae, indicando menor apetito por riesgo.
-- El peso colombiano se debilita frente al dólar.
+- Bitcoin muestra demanda especulativa positiva.
