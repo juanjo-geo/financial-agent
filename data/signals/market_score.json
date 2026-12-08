@@ -1,19 +1,19 @@
 {
   "fecha": "2026-12-08",
-  "generado_en": "2026-12-08 01:34:57",
-  "score": 52,
-  "label": "Senales claras",
-  "color": "#2563EB",
-  "narrative": "Las senales son legibles: regimen INFLACIONARIO con sesgo Mixto. Existen algunas contradicciones entre componentes que moderan la conviccion.",
+  "generado_en": "2026-12-08 23:18:36",
+  "score": 45,
+  "label": "Visibilidad moderada",
+  "color": "#E65100",
+  "narrative": "Visibilidad parcial. Regimen INFLACIONARIO pero con senales mixtas (sesgo Mixto, riesgo Bajo). Se recomienda cautela.",
   "componentes": {
     "claridad_regimen": {
-      "pts": 7.8,
-      "desc": "Regimen INFLACIONARIO (confianza +31pts)",
+      "pts": 2.8,
+      "desc": "Regimen INFLACIONARIO (confianza +11pts)",
       "max": 25
     },
     "conviccion_senales": {
-      "pts": 16.0,
-      "desc": "Conviccion 8/10",
+      "pts": 14.0,
+      "desc": "Conviccion 7/10",
       "max": 20
     },
     "coherencia_pred": {

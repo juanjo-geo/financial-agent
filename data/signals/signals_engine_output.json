@@ -4,19 +4,18 @@
     "sesgo_mercado": "Mixto",
     "presion_inflacionaria": "Neutral",
     "presion_cop": "Neutral",
-    "conviccion": 8
+    "conviccion": 7
   },
   "scores_internos": {
-    "riesgo_score": 0.0,
+    "riesgo_score": -0.3,
     "sesgo_risk_on": 1.0,
-    "sesgo_risk_off": 1.5,
+    "sesgo_risk_off": 0.5,
     "inflacion_score": 0.2,
     "cop_score": 1.0,
-    "conviccion_razon": "6 indicador(es) con movimiento significativo"
+    "conviccion_razon": "5 indicador(es) con movimiento significativo"
   },
   "factores": {
     "riesgo": {
-      "btc_weak": 0.3,
       "sp500_up": -0.3
     },
     "inflacion": {
@@ -27,7 +26,6 @@
       "news_colombia_alta": 1.0
     },
     "sesgo": {
-      "btc": "Risk-off +1 (BTC -1.7%)",
       "sp500": "Risk-on +1 (SP500 +0.7%)",
       "news": "Risk-off +0.5 (noticias apetito_riesgo)"
     }
@@ -43,14 +41,14 @@
   "variaciones_mercado": {
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
-    "brent": -0.1787,
-    "btc": -1.2516,
+    "brent": -0.1872,
+    "btc": 0.1688,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
-    "dxy": 0.0153,
+    "dxy": 0.1013,
     "eurusd": -0.4272004358978313,
     "global_inflation_proxy": 0.0,
-    "gold": -0.042,
+    "gold": -0.1876,
     "googl": 1.6667244074483507,
     "meta": 0.8074003702988811,
     "msft": 0.96676745696868,
@@ -66,14 +64,14 @@
   "variaciones_ajustadas": {
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
-    "brent": -0.2460699,
-    "btc": -1.7497368,
+    "brent": -0.25642655999999997,
+    "btc": 0.23520592,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
-    "dxy": 0.02166174,
+    "dxy": 0.14316729,
     "eurusd": -0.4272004358978313,
     "global_inflation_proxy": 0.0,
-    "gold": -0.056800800000000005,
+    "gold": -0.25697447999999995,
     "googl": 1.6667244074483507,
     "meta": 0.8074003702988811,
     "msft": 0.96676745696868,
@@ -87,10 +85,10 @@
     "wti": 12.515168936486138
   },
   "multiplicadores_activos": {
-    "brent": 1.377,
-    "btc": 1.398,
-    "dxy": 1.4158,
-    "usdcop": 1.2554,
-    "gold": 1.3524
+    "brent": 1.3698,
+    "btc": 1.3934,
+    "dxy": 1.4133,
+    "usdcop": 1.2726,
+    "gold": 1.3698
   }
 }
