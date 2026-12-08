@@ -1,23 +1,23 @@
 {
-  "generado_en": "2026-12-06 20:05:41",
+  "generado_en": "2026-12-08 01:36:08",
   "modelo": "RandomForest-Binary",
   "lag_days": 5,
   "forward_days": 2,
   "n_train": 2841,
   "n_features": 102,
-  "cv_accuracy": 0.5319,
-  "cv_std": 0.0224,
+  "cv_accuracy": 0.5332,
+  "cv_std": 0.024,
   "top_features": {
-    "onchain_active_addr_chg": 0.0225,
-    "dxy_chg_lag5": 0.021,
-    "btc_vol10": 0.0192,
-    "eurusd_chg_lag2": 0.0177,
-    "wti_chg_lag1": 0.0174,
-    "onchain_mempool_size_chg_lag1": 0.0169,
-    "wti_chg_lag5": 0.0162,
-    "nasdaq_chg_lag3": 0.0162,
-    "nasdaq_chg_lag1": 0.016,
-    "btc_rsi14": 0.0158
+    "onchain_active_addr_chg": 0.0231,
+    "btc_vol10": 0.0207,
+    "dxy_chg_lag5": 0.0194,
+    "nasdaq_chg_lag3": 0.0182,
+    "wti_chg_lag1": 0.017,
+    "eurusd_chg_lag2": 0.0168,
+    "wti_chg_lag5": 0.0166,
+    "btc_vol_chg": 0.0162,
+    "fg_value_norm": 0.0162,
+    "btc_rsi14": 0.0157
   },
   "target_threshold": 0.5,
   "distribucion_clases": {
@@ -28,8 +28,8 @@
     "direccion": "Bajista",
     "valor_pred": -1,
     "probabilidades": {
-      "-1": 0.5098,
-      "1": 0.4902
+      "-1": 0.5035,
+      "1": 0.4965
     },
     "confianza_ml": 1
   }
