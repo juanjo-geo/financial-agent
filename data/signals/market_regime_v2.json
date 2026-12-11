@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-10",
-  "generado_en": "2026-12-10 02:39:17",
+  "fecha": "2026-12-11",
+  "generado_en": "2026-12-11 05:33:27",
   "regime": "INFLACIONARIO",
   "scores": {
     "INFLACIONARIO": 55,
@@ -10,34 +10,34 @@
   },
   "confianza": 11,
   "drivers": [
-    "Brent +0.55%/dia",
-    "Oro +0.36%/dia"
+    "Brent +0.30%/dia",
+    "Oro +0.46%/dia"
   ],
   "descripcion": "El mercado muestra señales de presion inflacionaria. El petroleo y los metales preciosos registran tendencias alcistas que suelen preceder incrementos en expectativas de inflacion.",
   "trend_summary": {
     "brent": {
-      "avg_pct_dia": 0.551,
-      "volatilidad": 1.719,
+      "avg_pct_dia": 0.304,
+      "volatilidad": 1.769,
       "n_dias": 15
     },
     "btc": {
-      "avg_pct_dia": -1.474,
-      "volatilidad": 4.337,
+      "avg_pct_dia": -1.37,
+      "volatilidad": 4.341,
       "n_dias": 15
     },
     "dxy": {
-      "avg_pct_dia": -0.022,
-      "volatilidad": 0.183,
+      "avg_pct_dia": 0.007,
+      "volatilidad": 0.141,
       "n_dias": 15
     },
     "gold": {
-      "avg_pct_dia": 0.362,
-      "volatilidad": 1.276,
+      "avg_pct_dia": 0.461,
+      "volatilidad": 1.115,
       "n_dias": 15
     },
     "usdcop": {
-      "avg_pct_dia": -0.058,
-      "volatilidad": 1.104,
+      "avg_pct_dia": -0.251,
+      "volatilidad": 0.733,
       "n_dias": 15
     }
   },

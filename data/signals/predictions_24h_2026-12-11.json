@@ -1,0 +1,106 @@
+{
+  "fecha": "2026-12-11",
+  "generado_en": "2026-12-11 05:34:26",
+  "predicciones": {
+    "brent": {
+      "direccion_24h": "Bajista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 9,
+      "confianza_calibrada": 10,
+      "razon": "La tendencia de 7d (-0.79%/dia) es negativa y apunta a presion bajista.",
+      "_slope_pct_dia": -0.788,
+      "_momentum_pct": -1.7777,
+      "_trend_score": -1.576,
+      "_momentum_score": -0.889,
+      "_signal_score": -0.9,
+      "_total_score": -1.15,
+      "_n_puntos_7d": 7,
+      "_calibration_factor": 1.0903,
+      "_weights_used": {
+        "trend": 0.3755,
+        "momentum": 0.3099,
+        "signals": 0.3146
+      }
+    },
+    "btc": {
+      "direccion_24h": "Alcista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 7,
+      "confianza_calibrada": 7,
+      "razon": "La tendencia de 7d (+0.67%/dia) es positiva y apunta a continuacion alcista.",
+      "_slope_pct_dia": 0.6711,
+      "_momentum_pct": -0.4827,
+      "_trend_score": 1.342,
+      "_momentum_score": -0.241,
+      "_signal_score": 0.8,
+      "_total_score": 0.681,
+      "_n_puntos_7d": 7,
+      "_calibration_factor": 0.9725,
+      "_weights_used": {
+        "trend": 0.3755,
+        "momentum": 0.3099,
+        "signals": 0.3146
+      }
+    },
+    "dxy": {
+      "direccion_24h": "Lateral",
+      "magnitud_esperada": "Leve",
+      "confianza": 3,
+      "confianza_calibrada": 6,
+      "razon": "Las senales del dia (sesgo Mixto, riesgo Bajo) podrian reflejar movimiento lateral o consolidacion.",
+      "_slope_pct_dia": 0.0515,
+      "_momentum_pct": -0.0256,
+      "_trend_score": 0.103,
+      "_momentum_score": -0.013,
+      "_signal_score": 0.0,
+      "_total_score": 0.035,
+      "_n_puntos_7d": 7,
+      "_calibration_factor": 2.0958,
+      "_weights_used": {
+        "trend": 0.3755,
+        "momentum": 0.3099,
+        "signals": 0.3146
+      }
+    },
+    "usdcop": {
+      "direccion_24h": "Lateral",
+      "magnitud_esperada": "Leve",
+      "confianza": 3,
+      "confianza_calibrada": 6,
+      "razon": "La presion COP (Neutral) junto al sesgo (Mixto) sugieren movimiento lateral o consolidacion en el par.",
+      "_slope_pct_dia": -0.0007,
+      "_momentum_pct": 0.1691,
+      "_trend_score": -0.001,
+      "_momentum_score": 0.085,
+      "_signal_score": -0.3,
+      "_total_score": -0.069,
+      "_n_puntos_7d": 7,
+      "_calibration_factor": 2.0958,
+      "_weights_used": {
+        "trend": 0.3755,
+        "momentum": 0.3099,
+        "signals": 0.3146
+      }
+    },
+    "gold": {
+      "direccion_24h": "Bajista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 7,
+      "confianza_calibrada": 7,
+      "razon": "La tendencia de 7d (-0.39%/dia) es negativa y apunta a presion bajista.",
+      "_slope_pct_dia": -0.3871,
+      "_momentum_pct": -0.8043,
+      "_trend_score": -0.774,
+      "_momentum_score": -0.402,
+      "_signal_score": -0.8,
+      "_total_score": -0.667,
+      "_n_puntos_7d": 7,
+      "_calibration_factor": 0.9725,
+      "_weights_used": {
+        "trend": 0.3755,
+        "momentum": 0.3099,
+        "signals": 0.3146
+      }
+    }
+  }
+}
