@@ -1,16 +1,16 @@
 {
-  "fecha": "2026-12-11",
-  "generado_en": "2026-12-11 05:34:26",
-  "n_evaluaciones": 1397,
+  "fecha": "2026-12-12",
+  "generado_en": "2026-12-12 05:28:35",
+  "n_evaluaciones": 1401,
   "weights": {
     "trend": 0.3755,
-    "momentum": 0.3099,
-    "signals": 0.3146
+    "momentum": 0.3098,
+    "signals": 0.3147
   },
   "hit_rates": {
-    "trend": 0.4195,
-    "momentum": 0.3465,
-    "signals": 0.3515
+    "trend": 0.4197,
+    "momentum": 0.3462,
+    "signals": 0.3519
   },
   "pesos_anteriores": {
     "trend": 0.3755,
