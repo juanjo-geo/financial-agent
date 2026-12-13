@@ -1,11 +1,11 @@
 MACRO MARKET REPORT
 -------------------------
-Generado: 2026-12-12 05:28:04.052015
+Generado: 2026-12-13 04:04:57.872248
 
 AAPL | 0.21% | up | none
 AMZN | 1.36% | up | low
 BRENT | -5.22% | down | high
-BTC | 1.25% | up | none
+BTC | 0.66% | up | none
 BTC_VOLUME | 6.91% | up | high
 COPPER | -0.84% | down | none
 DXY | -0.11% | down | none

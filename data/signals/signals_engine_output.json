@@ -7,18 +7,17 @@
     "conviccion": 8
   },
   "scores_internos": {
-    "riesgo_score": -0.6,
-    "sesgo_risk_on": 2.0,
+    "riesgo_score": -0.3,
+    "sesgo_risk_on": 1.0,
     "sesgo_risk_off": 2.0,
     "inflacion_score": -3.5,
     "cop_score": 2.5,
-    "conviccion_razon": "7 indicador(es) con movimiento significativo"
+    "conviccion_razon": "6 indicador(es) con movimiento significativo"
   },
   "factores": {
     "riesgo": {
       "brent_fall": -0.5,
       "gold_up": 0.5,
-      "btc_up": -0.3,
       "sp500_up": -0.3
     },
     "inflacion": {
@@ -32,7 +31,6 @@
       "news_colombia_alta": 1.0
     },
     "sesgo": {
-      "btc": "Risk-on +1 (BTC +1.7%)",
       "sp500": "Risk-on +1 (SP500 +0.7%)",
       "gold": "Risk-off +1.5 (Oro +1.5%)",
       "news": "Risk-off +0.5 (noticias apetito_riesgo)"
@@ -50,7 +48,7 @@
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
     "brent": -5.2214,
-    "btc": 1.2509,
+    "btc": 0.6642,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
     "dxy": -0.1136,
@@ -72,8 +70,8 @@
   "variaciones_ajustadas": {
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
-    "brent": -7.1063254,
-    "btc": 1.7361241099999998,
+    "brent": -7.24678106,
+    "btc": 0.92184318,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
     "dxy": -0.16019872,
@@ -93,10 +91,10 @@
     "wti": 12.515168936486138
   },
   "multiplicadores_activos": {
-    "brent": 1.361,
+    "brent": 1.3879,
     "btc": 1.3879,
     "dxy": 1.4102,
-    "usdcop": 1.2917,
+    "usdcop": 1.329,
     "gold": 1.3879
   }
 }
