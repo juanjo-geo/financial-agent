@@ -1,11 +1,11 @@
 {
-  "generado_en": "2026-12-13 04:06:12",
-  "fecha": "2026-12-13",
-  "direccion": "Bajista",
-  "valor_pred": -1,
+  "generado_en": "2026-12-14 03:31:09",
+  "fecha": "2026-12-14",
+  "direccion": "Alcista",
+  "valor_pred": 1,
   "probabilidades": {
-    "-1": 0.502,
-    "1": 0.498
+    "-1": 0.4918,
+    "1": 0.5082
   },
   "confianza_ml": 1,
   "cv_accuracy": 0.5328,
