@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-12-14",
-  "generado_en": "2026-12-14 03:30:13",
-  "score": 53,
+  "fecha": "2026-12-15",
+  "generado_en": "2026-12-15 09:46:07",
+  "score": 51,
   "label": "Senales claras",
   "color": "#2563EB",
-  "narrative": "Las senales son legibles: regimen CRISIS con sesgo Mixto. Existen algunas contradicciones entre componentes que moderan la conviccion.",
+  "narrative": "Las senales son legibles: regimen CRISIS con sesgo Risk-off. Existen algunas contradicciones entre componentes que moderan la conviccion.",
   "componentes": {
     "claridad_regimen": {
       "pts": 8.0,
@@ -12,13 +12,13 @@
       "max": 25
     },
     "conviccion_senales": {
-      "pts": 14.0,
-      "desc": "Conviccion 7/10",
+      "pts": 16.0,
+      "desc": "Conviccion 8/10",
       "max": 20
     },
     "coherencia_pred": {
-      "pts": 19.4,
-      "desc": "Conf. calibrada media 7.8/10 (4 activos)",
+      "pts": 13.8,
+      "desc": "Conf. calibrada media 5.5/10 (2 activos)",
       "max": 25
     },
     "senales_compuestas": {
@@ -27,8 +27,8 @@
       "max": 15
     },
     "estabilidad_macro": {
-      "pts": 11.9,
-      "desc": "Regime change 21/100 (Estable)",
+      "pts": 13.2,
+      "desc": "Regime change 12/100 (Estable)",
       "max": 15
     }
   }
