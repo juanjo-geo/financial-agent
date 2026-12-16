@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-15",
-  "generado_en": "2026-12-15 09:46:06",
+  "fecha": "2026-12-16",
+  "generado_en": "2026-12-16 05:43:28",
   "regime": "CRISIS",
   "scores": {
     "INFLACIONARIO": 25,
     "RISK-ON": 0,
     "CRISIS": 72,
-    "LATERAL": 40
+    "LATERAL": 60
   },
-  "confianza": 32,
+  "confianza": 12,
   "drivers": [
     "BRENT, BTC en caida",
     "Volatilidad alta en BRENT, BTC"
@@ -16,28 +16,28 @@
   "descripcion": "El mercado exhibe comportamiento de aversion al riesgo generalizada. Multiples activos registran caidas simultaneas, lo que sugiere un episodio de desapalancamiento o shock de liquidez.",
   "trend_summary": {
     "brent": {
-      "avg_pct_dia": -0.801,
-      "volatilidad": 2.412,
+      "avg_pct_dia": -0.794,
+      "volatilidad": 2.415,
       "n_dias": 15
     },
     "btc": {
-      "avg_pct_dia": -1.362,
-      "volatilidad": 4.371,
+      "avg_pct_dia": -1.382,
+      "volatilidad": 4.357,
       "n_dias": 15
     },
     "dxy": {
-      "avg_pct_dia": -0.021,
-      "volatilidad": 0.123,
+      "avg_pct_dia": -0.018,
+      "volatilidad": 0.127,
       "n_dias": 15
     },
     "gold": {
-      "avg_pct_dia": 0.416,
-      "volatilidad": 1.076,
+      "avg_pct_dia": 0.296,
+      "volatilidad": 1.067,
       "n_dias": 15
     },
     "usdcop": {
-      "avg_pct_dia": -0.049,
-      "volatilidad": 0.474,
+      "avg_pct_dia": 0.035,
+      "volatilidad": 0.405,
       "n_dias": 15
     }
   },

@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-15",
-  "generado_en": "2026-12-15 09:46:07",
-  "total_predicciones": 1751,
+  "fecha": "2026-12-16",
+  "generado_en": "2026-12-16 05:43:30",
+  "total_predicciones": 1756,
   "bandas": {
     "1-3": {
       "n": 339,
@@ -12,26 +12,26 @@
       "suficientes_datos": true
     },
     "4-6": {
-      "n": 922,
-      "acierto_real": 0.6649,
+      "n": 924,
+      "acierto_real": 0.6656,
       "acierto_esperado": 0.55,
-      "factor": 1.2088,
+      "factor": 1.2102,
       "status": "Subconfiado",
       "suficientes_datos": true
     },
     "7-8": {
-      "n": 311,
-      "acierto_real": 0.6785,
+      "n": 312,
+      "acierto_real": 0.6795,
       "acierto_esperado": 0.7,
-      "factor": 0.9692,
+      "factor": 0.9707,
       "status": "Bien calibrado",
       "suficientes_datos": true
     },
     "9-10": {
-      "n": 179,
-      "acierto_real": 0.9497,
+      "n": 181,
+      "acierto_real": 0.9503,
       "acierto_esperado": 0.87,
-      "factor": 1.0916,
+      "factor": 1.0923,
       "status": "Bien calibrado",
       "suficientes_datos": true
     }

@@ -1,12 +1,9 @@
 SEÑALES DE MERCADO
-Generado: 2026-12-15 09:46:03
+Generado: 2026-12-16 05:43:25
 --------------------------------------------------
 
 - AMZN sube 1.36% (movimiento leve relevante). Valor actual: 209.36 USD
-- Brent cae 1.80% (movimiento leve relevante). Valor actual: 82.92 USD/bbl
-- Bitcoin cae 2.17% (movimiento leve relevante). Valor actual: 44,707.05 USD
 - BTC_VOLUME sube 6.91% (movimiento fuerte). Valor actual: 38,983,573,504.00 BTC
-- Oro (XAU/USD) sube 0.94% (movimiento leve relevante). Valor actual: 3,720.60 USD/oz
 - GOOGL sube 1.67% (movimiento leve relevante). Valor actual: 295.54 USD
 - NASDAQ sube 1.46% (movimiento leve relevante). Valor actual: 21,786.78 USD
 - NVDA sube 2.46% (movimiento relevante). Valor actual: 176.41 USD

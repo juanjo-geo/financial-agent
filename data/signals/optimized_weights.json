@@ -1,20 +1,20 @@
 {
-  "fecha": "2026-12-15",
-  "generado_en": "2026-12-15 09:46:54",
-  "n_evaluaciones": 1413,
+  "fecha": "2026-12-16",
+  "generado_en": "2026-12-16 05:44:29",
+  "n_evaluaciones": 1417,
   "weights": {
+    "trend": 0.3751,
+    "momentum": 0.31,
+    "signals": 0.3149
+  },
+  "hit_rates": {
+    "trend": 0.4199,
+    "momentum": 0.3472,
+    "signals": 0.3529
+  },
+  "pesos_anteriores": {
     "trend": 0.3752,
     "momentum": 0.31,
     "signals": 0.3148
-  },
-  "hit_rates": {
-    "trend": 0.4197,
-    "momentum": 0.3468,
-    "signals": 0.3524
-  },
-  "pesos_anteriores": {
-    "trend": 0.3753,
-    "momentum": 0.31,
-    "signals": 0.3147
   }
 }

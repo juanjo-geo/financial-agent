@@ -1,11 +1,11 @@
 {
-  "fecha": "2026-12-15",
-  "generado_en": "2026-12-15 09:46:05",
-  "score": 11.7,
+  "fecha": "2026-12-16",
+  "generado_en": "2026-12-16 05:43:27",
+  "score": 12.7,
   "nivel": "Estable",
   "tipo_cambio": "Gradual",
   "alerta": false,
-  "direccion": "Mixto",
+  "direccion": "Mejora",
   "transiciones": [
     {
       "dimension": "riesgo_macro",
@@ -18,27 +18,26 @@
   ],
   "descripcion": "El mercado se encuentra en un regimen estable. Las senales macro no muestran cambios significativos en los ultimos 14 dias.",
   "scores_por_dim": {
-    "sesgo_mercado": 2.27,
+    "sesgo_mercado": 2.73,
     "riesgo_macro": 5.45,
-    "presion_inflacionaria": 2.42,
-    "presion_cop": 1.52
+    "presion_inflacionaria": 1.82,
+    "presion_cop": 2.73
   },
   "recientes": {
-    "sesgo_mercado": 0.333,
+    "sesgo_mercado": 0.0,
     "riesgo_macro": 0.0,
-    "presion_inflacionaria": -0.333,
-    "presion_cop": 0.333
+    "presion_inflacionaria": 0.0,
+    "presion_cop": 0.0
   },
   "baselines": {
     "sesgo_mercado": 0.182,
     "riesgo_macro": 0.364,
-    "presion_inflacionaria": -0.091,
-    "presion_cop": 0.182
+    "presion_inflacionaria": -0.182,
+    "presion_cop": 0.273
   },
   "n_dias_analizados": 14,
   "series": {
     "sesgo_mercado": [
-      "Mixto",
       "Mixto",
       "Mixto",
       "Risk-off",
@@ -51,15 +50,16 @@
       "Mixto",
       "Mixto",
       "Mixto",
-      "Risk-off"
+      "Risk-off",
+      "Risk-on"
     ],
     "riesgo_macro": [
       "Bajo",
+      "Medio",
+      "Medio",
+      "Medio",
+      "Medio",
       "Bajo",
-      "Medio",
-      "Medio",
-      "Medio",
-      "Medio",
       "Bajo",
       "Bajo",
       "Bajo",
@@ -71,7 +71,6 @@
     ],
     "presion_inflacionaria": [
       "Neutral",
-      "Neutral",
       "Alcista",
       "Bajista",
       "Alcista",
@@ -83,12 +82,12 @@
       "Bajista",
       "Bajista",
       "Alcista",
-      "Bajista"
+      "Bajista",
+      "Neutral"
     ],
     "presion_cop": [
       "Neutral",
       "Neutral",
-      "Neutral",
       "Alcista USD/COP",
       "Neutral",
       "Neutral",
@@ -98,6 +97,7 @@
       "Neutral",
       "Alcista USD/COP",
       "Alcista USD/COP",
+      "Neutral",
       "Neutral",
       "Neutral"
     ]
