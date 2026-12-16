@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-16 05:44:40",
+  "generado_en": "2026-12-16 20:55:15",
   "modelo": "RandomForest-Binary",
   "lag_days": 5,
   "forward_days": 2,
@@ -8,11 +8,11 @@
   "cv_accuracy": 0.5332,
   "cv_std": 0.024,
   "top_features": {
-    "onchain_active_addr_chg": 0.0239,
+    "onchain_active_addr_chg": 0.0238,
     "btc_vol10": 0.0192,
     "dxy_chg_lag5": 0.0187,
-    "eurusd_chg_lag2": 0.0175,
     "wti_chg_lag1": 0.0175,
+    "eurusd_chg_lag2": 0.0175,
     "wti_chg_lag5": 0.0168,
     "nasdaq_chg_lag3": 0.0165,
     "onchain_mempool_size_chg_lag1": 0.0162,
@@ -25,11 +25,11 @@
     "-1": 1280
   },
   "prediccion_hoy": {
-    "direccion": "Bajista",
-    "valor_pred": -1,
+    "direccion": "Alcista",
+    "valor_pred": 1,
     "probabilidades": {
-      "-1": 0.502,
-      "1": 0.498
+      "-1": 0.4932,
+      "1": 0.5068
     },
     "confianza_ml": 1
   }

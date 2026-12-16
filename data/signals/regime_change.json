@@ -1,32 +1,32 @@
 {
   "fecha": "2026-12-16",
-  "generado_en": "2026-12-16 05:43:27",
-  "score": 12.7,
+  "generado_en": "2026-12-16 20:54:26",
+  "score": 10.6,
   "nivel": "Estable",
   "tipo_cambio": "Gradual",
   "alerta": false,
-  "direccion": "Mejora",
+  "direccion": "Mixto",
   "transiciones": [
     {
-      "dimension": "riesgo_macro",
-      "dimension_label": "Riesgo Macro",
-      "de": "Bajo",
-      "a": "Bajo",
-      "score_parcial": 5.45,
-      "peso_dimension": 30
+      "dimension": "presion_inflacionaria",
+      "dimension_label": "Presion Inflacionaria",
+      "de": "Neutral",
+      "a": "Alcista",
+      "score_parcial": 5.15,
+      "peso_dimension": 20
     }
   ],
   "descripcion": "El mercado se encuentra en un regimen estable. Las senales macro no muestran cambios significativos en los ultimos 14 dias.",
   "scores_por_dim": {
-    "sesgo_mercado": 2.73,
-    "riesgo_macro": 5.45,
-    "presion_inflacionaria": 1.82,
+    "sesgo_mercado": 2.27,
+    "riesgo_macro": 0.45,
+    "presion_inflacionaria": 5.15,
     "presion_cop": 2.73
   },
   "recientes": {
-    "sesgo_mercado": 0.0,
-    "riesgo_macro": 0.0,
-    "presion_inflacionaria": 0.0,
+    "sesgo_mercado": 0.333,
+    "riesgo_macro": 0.333,
+    "presion_inflacionaria": 0.333,
     "presion_cop": 0.0
   },
   "baselines": {
@@ -51,7 +51,7 @@
       "Mixto",
       "Mixto",
       "Risk-off",
-      "Risk-on"
+      "Mixto"
     ],
     "riesgo_macro": [
       "Bajo",
@@ -67,7 +67,7 @@
       "Bajo",
       "Bajo",
       "Bajo",
-      "Bajo"
+      "Medio"
     ],
     "presion_inflacionaria": [
       "Neutral",
@@ -83,7 +83,7 @@
       "Bajista",
       "Alcista",
       "Bajista",
-      "Neutral"
+      "Alcista"
     ],
     "presion_cop": [
       "Neutral",

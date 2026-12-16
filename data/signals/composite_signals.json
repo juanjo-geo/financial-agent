@@ -1,13 +1,28 @@
 {
   "fecha": "2026-12-16",
-  "generado_en": "2026-12-16 05:43:29",
-  "n_activas": 0,
-  "activas": [],
+  "generado_en": "2026-12-16 20:54:27",
+  "n_activas": 2,
+  "activas": [
+    {
+      "id": "macro_fuerte",
+      "nombre": "Alerta macro fuerte",
+      "descripcion": "Petroleo y dolar suben juntos: señal de tension macro global.",
+      "severidad": "HIGH",
+      "icono": "!"
+    },
+    {
+      "id": "dxy_presion_metales",
+      "nombre": "Fortaleza del dolar presiona metales",
+      "descripcion": "DXY al alza y Oro a la baja: correlacion inversa activa.",
+      "severidad": "LOW",
+      "icono": "~"
+    }
+  ],
   "variaciones": {
-    "brent": 0.4026,
-    "btc": 1.4859,
-    "dxy": 0.2089,
-    "usdcop": 0.2647,
-    "gold": -0.4644
+    "brent": 3.6969,
+    "btc": -1.0303,
+    "dxy": 0.7239,
+    "usdcop": -0.9242,
+    "gold": -1.506
   }
 }
