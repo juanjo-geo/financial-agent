@@ -1,29 +1,29 @@
 MARKET REGIME REPORT
 ------------------------------
-Generado: 2026-12-16 20:54:24
+Generado: 2026-12-17 17:48:04
 
 REGÍMENES DETECTADOS
 ------------------------------
+- Risk Appetite
 - Inflation Pressure
-- EM FX Relief
 
 EXPLICACIÓN
 ------------------------------
+- Bitcoin sube, señal de apetito por riesgo y demanda especulativa.
 - El petróleo sube con intensidad, aumentando presión inflacionaria energética.
-- USD/COP cae, señal de alivio relativo para la moneda colombiana.
 
 SEÑALES BASE
 ------------------------------
 - AAPL: 0.21% | up | none
 - AMZN: 1.36% | up | low
-- BRENT: 3.70% | up | medium
-- BTC: -1.03% | down | none
+- BRENT: 2.77% | up | medium
+- BTC: 5.08% | up | high
 - BTC_VOLUME: 6.91% | up | high
 - COPPER: -0.84% | down | none
-- DXY: 0.72% | up | low
+- DXY: -0.35% | down | none
 - EURUSD: -0.43% | down | none
 - GLOBAL_INFLATION_PROXY: 0.00% | flat | none
-- GOLD: -1.51% | down | medium
+- GOLD: 1.19% | up | low
 - GOOGL: 1.67% | up | low
 - META: 0.81% | up | none
 - MSFT: 0.97% | up | none
@@ -33,5 +33,5 @@ SEÑALES BASE
 - SILVER: -3.57% | down | medium
 - SP500: 0.74% | up | none
 - TSLA: 0.25% | up | none
-- USDCOP: -0.92% | down | low
+- USDCOP: -0.21% | down | none
 - WTI: 12.52% | up | high

@@ -1755,3 +1755,8 @@ fecha,indicador,direccion_predicha,cambio_real,acerto,confianza_predicha
 2026-12-16,dxy,Alcista,0.0453,1,7
 2026-12-16,usdcop,Lateral,-0.1278,1,5
 2026-12-16,gold,Lateral,0.9359,1,5
+2026-12-17,brent,Alcista,3.6969,1,6
+2026-12-17,btc,Bajista,-1.0303,1,7
+2026-12-17,dxy,Alcista,0.7239,1,5
+2026-12-17,usdcop,Lateral,-0.9242,1,5
+2026-12-17,gold,Lateral,-1.506,0,6
