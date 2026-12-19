@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-18",
-  "generado_en": "2026-12-18 17:31:49",
+  "fecha": "2026-12-19",
+  "generado_en": "2026-12-19 16:45:06",
   "senales": {
     "riesgo_macro": "Bajo",
     "sesgo_mercado": "Risk-on",
@@ -11,24 +11,25 @@
   "interpretacion": {
     "driver_principal": "El WTI avanzo +12.5%, en linea con presiones en el mercado de crudo liviano.",
     "driver_secundario": "BTC_VOLUME registro un avance de +6.9% en la sesion.",
-    "lectura_cruzada": "La sesion sugiere apetito por activos de riesgo, con dinamicas positivas en los principales indicadores de confianza.",
+    "lectura_cruzada": "La sesion sugiere apetito por activos de riesgo, con dinamicas positivas en los principales indicadores de confianza. El repliegue del oro junto al avance de Bitcoin podria reflejar rotacion hacia activos especulativos en un ambiente de menor aversion al riesgo.",
     "cierre_ejecutivo": "El entorno macro parece moderadamente estable en esta sesion, sin senales que apunten a una disrupcion significativa en los mercados. La presion inflacionaria sugiere que los bancos centrales podrian mantener una postura restrictiva por mas tiempo del esperado. Las senales presentan una conviccion 8/10, por lo que la narrativa descrita parece robusta con la informacion disponible hoy."
   },
   "scores_internos": {
-    "riesgo_score": -0.6,
-    "sesgo_risk_on": 2.0,
+    "riesgo_score": -1.3,
+    "sesgo_risk_on": 3.5,
     "sesgo_risk_off": 0.5,
-    "inflacion_score": 1.7,
+    "inflacion_score": 1.5,
     "cop_score": 1.5,
     "conviccion_razon": "6 indicador(es) con movimiento significativo"
   },
   "factores": {
     "riesgo": {
-      "btc_up": -0.3,
+      "btc_rally": -1.0,
       "sp500_up": -0.3
     },
     "inflacion": {
       "brent_mild": 1.5,
+      "gold_weak": -0.2,
       "silver_down": -0.3,
       "news_petroleo_alta": 0.5
     },
@@ -37,30 +38,31 @@
       "news_colombia_alta": 1.0
     },
     "sesgo": {
-      "btc": "Risk-on +1 (BTC +1.5%)",
+      "btc": "Risk-on +2 (BTC +4.3%)",
       "sp500": "Risk-on +1 (SP500 +0.7%)",
+      "gold": "Risk-on +0.5 (Oro -1.4%)",
       "news": "Risk-off +0.5 (noticias apetito_riesgo)"
     }
   },
   "pesos_noticias": {
     "inflacion": 1,
     "dolar": 3,
-    "cripto": 3,
     "petroleo": 3,
+    "cripto": 3,
     "colombia": 3,
     "apetito_riesgo": 3
   },
   "variaciones_mercado": {
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
-    "brent": 0.7561,
-    "btc": 1.0919,
+    "brent": 1.0325,
+    "btc": 3.1886,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
-    "dxy": 0.2207,
+    "dxy": 0.2263,
     "eurusd": -0.4272004358978313,
     "global_inflation_proxy": 0.0,
-    "gold": -0.3237,
+    "gold": -1.0652,
     "googl": 1.6667244074483507,
     "meta": 0.8074003702988811,
     "msft": 0.96676745696868,
@@ -70,15 +72,15 @@
     "silver": -3.5728611223828968,
     "sp500": 0.7433295908440843,
     "tsla": 0.2452289053218746,
-    "usdcop": -0.1379,
+    "usdcop": 0.0,
     "wti": 12.515168936486138
   },
   "ml_prediccion": {
-    "direccion_btc_manana": "Alcista",
+    "direccion_btc_manana": "Bajista",
     "confianza_ml": 1,
     "probabilidades": {
-      "-1": 0.4981,
-      "1": 0.5019
+      "-1": 0.5051,
+      "1": 0.4949
     },
     "cv_accuracy_modelo": 53.3,
     "modelo": "RandomForest-Binary",
