@@ -1,10 +1,8 @@
 SEÑALES DE MERCADO
-Generado: 2026-12-19 16:45:05
+Generado: 2026-12-20 17:01:04
 --------------------------------------------------
 
 - AMZN sube 1.36% (movimiento leve relevante). Valor actual: 209.36 USD
-- Brent sube 1.03% (movimiento leve relevante). Valor actual: 90.02 USD/bbl
-- Bitcoin sube 3.19% (movimiento relevante). Valor actual: 47,159.99 USD
 - BTC_VOLUME sube 6.91% (movimiento fuerte). Valor actual: 38,983,573,504.00 BTC
 - Oro (XAU/USD) cae 1.07% (movimiento leve relevante). Valor actual: 3,677.90 USD/oz
 - GOOGL sube 1.67% (movimiento leve relevante). Valor actual: 295.54 USD

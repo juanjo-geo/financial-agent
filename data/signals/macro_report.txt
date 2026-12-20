@@ -1,11 +1,11 @@
 MACRO MARKET REPORT
 -------------------------
-Generado: 2026-12-19 16:45:05.445328
+Generado: 2026-12-20 17:01:04.567729
 
 AAPL | 0.21% | up | none
 AMZN | 1.36% | up | low
-BRENT | 1.03% | up | low
-BTC | 3.19% | up | medium
+BRENT | 0.58% | up | none
+BTC | -0.50% | down | none
 BTC_VOLUME | 6.91% | up | high
 COPPER | -0.84% | down | none
 DXY | 0.23% | up | none
@@ -27,4 +27,4 @@ WTI | 12.52% | up | high
 INTERPRETACIÓN MACRO
 -------------------------
 - El petróleo sube, lo que puede aumentar presiones inflacionarias globales.
-- Bitcoin muestra demanda especulativa positiva.
+- Bitcoin cae, indicando menor apetito por riesgo.
