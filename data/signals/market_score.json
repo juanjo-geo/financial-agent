@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-20",
-  "generado_en": "2026-12-20 17:01:07",
+  "fecha": "2026-12-21",
+  "generado_en": "2026-12-21 20:56:15",
   "score": 50,
   "label": "Visibilidad moderada",
   "color": "#E65100",
@@ -12,13 +12,13 @@
       "max": 25
     },
     "conviccion_senales": {
-      "pts": 14.0,
-      "desc": "Conviccion 7/10",
+      "pts": 16.0,
+      "desc": "Conviccion 8/10",
       "max": 20
     },
     "coherencia_pred": {
-      "pts": 21.2,
-      "desc": "Conf. calibrada media 8.5/10 (4 activos)",
+      "pts": 16.7,
+      "desc": "Conf. calibrada media 6.7/10 (3 activos)",
       "max": 25
     },
     "senales_compuestas": {
@@ -27,8 +27,8 @@
       "max": 15
     },
     "estabilidad_macro": {
-      "pts": 11.1,
-      "desc": "Regime change 26/100 (Estable)",
+      "pts": 13.1,
+      "desc": "Regime change 13/100 (Estable)",
       "max": 15
     }
   }
