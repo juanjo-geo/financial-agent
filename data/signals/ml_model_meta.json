@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-22 18:58:32",
+  "generado_en": "2026-12-23 18:51:40",
   "modelo": "RandomForest-Binary",
   "lag_days": 5,
   "forward_days": 2,
@@ -25,11 +25,11 @@
     "-1": 1280
   },
   "prediccion_hoy": {
-    "direccion": "Bajista",
-    "valor_pred": -1,
+    "direccion": "Alcista",
+    "valor_pred": 1,
     "probabilidades": {
-      "-1": 0.5004,
-      "1": 0.4996
+      "-1": 0.4876,
+      "1": 0.5124
     },
     "confianza_ml": 1
   }
