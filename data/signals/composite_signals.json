@@ -1,21 +1,13 @@
 {
-  "fecha": "2026-12-23",
-  "generado_en": "2026-12-23 18:50:44",
-  "n_activas": 1,
-  "activas": [
-    {
-      "id": "aversion_generalizada",
-      "nombre": "Sesion de aversion generalizada",
-      "descripcion": "Multiples activos en rojo simultaneamente: posible desapalancamiento.",
-      "severidad": "HIGH",
-      "icono": "!"
-    }
-  ],
+  "fecha": "2026-12-24",
+  "generado_en": "2026-12-24 18:29:02",
+  "n_activas": 0,
+  "activas": [],
   "variaciones": {
-    "brent": -3.2367,
-    "btc": -2.2537,
-    "dxy": 0.1988,
-    "usdcop": -1.4745,
-    "gold": 0.1134
+    "brent": -0.5666,
+    "btc": 3.8237,
+    "dxy": -0.2643,
+    "usdcop": -0.4669,
+    "gold": 0.2005
   }
 }
