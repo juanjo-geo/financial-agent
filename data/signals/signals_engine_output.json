@@ -7,15 +7,16 @@
     "conviccion": 7
   },
   "scores_internos": {
-    "riesgo_score": -0.3,
+    "riesgo_score": 0.0,
     "sesgo_risk_on": 1.0,
-    "sesgo_risk_off": 0.5,
+    "sesgo_risk_off": 1.5,
     "inflacion_score": 0.2,
     "cop_score": 0.5,
     "conviccion_razon": "5 indicador(es) con movimiento significativo"
   },
   "factores": {
     "riesgo": {
+      "btc_weak": 0.3,
       "sp500_up": -0.3
     },
     "inflacion": {
@@ -27,6 +28,7 @@
       "news_colombia_alta": 1.0
     },
     "sesgo": {
+      "btc": "Risk-off +1 (BTC -1.3%)",
       "sp500": "Risk-on +1 (SP500 +0.7%)",
       "news": "Risk-off +0.5 (noticias apetito_riesgo)"
     }
@@ -43,7 +45,7 @@
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
     "brent": 0.3426,
-    "btc": 0.5536,
+    "btc": -0.9462,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
     "dxy": -0.2539,
@@ -66,13 +68,13 @@
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
     "brent": 0.48313452,
-    "btc": 0.7683414399999999,
+    "btc": -1.31323098,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
     "dxy": -0.35804978,
     "eurusd": -0.4272004358978313,
     "global_inflation_proxy": 0.0,
-    "gold": 0.18606,
+    "gold": 0.18083800000000003,
     "googl": 1.6667244074483507,
     "meta": 0.8074003702988811,
     "msft": 0.96676745696868,
@@ -90,6 +92,6 @@
     "btc": 1.3879,
     "dxy": 1.4102,
     "usdcop": 1.2014,
-    "gold": 1.329
+    "gold": 1.2917
   }
 }

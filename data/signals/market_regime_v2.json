@@ -1,37 +1,37 @@
 {
-  "fecha": "2026-12-25",
-  "generado_en": "2026-12-25 18:31:26",
+  "fecha": "2026-12-26",
+  "generado_en": "2026-12-26 17:30:57",
   "regime": "LATERAL",
   "scores": {
     "INFLACIONARIO": 0,
-    "RISK-ON": 30,
+    "RISK-ON": 10,
     "CRISIS": 16,
     "LATERAL": 80
   },
-  "confianza": 50,
+  "confianza": 64,
   "drivers": [
     "4/5 activos sin tendencia definida"
   ],
   "descripcion": "El mercado no muestra una direccion clara. Los movimientos de precio son contenidos y sin tendencia definida, lo que indica consolidacion o espera de un catalizador.",
   "trend_summary": {
     "brent": {
-      "avg_pct_dia": -0.156,
-      "volatilidad": 2.6,
+      "avg_pct_dia": 0.215,
+      "volatilidad": 2.22,
       "n_dias": 15
     },
     "btc": {
-      "avg_pct_dia": 0.49,
-      "volatilidad": 2.287,
+      "avg_pct_dia": 0.343,
+      "volatilidad": 2.304,
       "n_dias": 15
     },
     "dxy": {
-      "avg_pct_dia": 0.033,
-      "volatilidad": 0.27,
+      "avg_pct_dia": 0.024,
+      "volatilidad": 0.277,
       "n_dias": 15
     },
     "gold": {
-      "avg_pct_dia": -0.158,
-      "volatilidad": 0.876,
+      "avg_pct_dia": -0.218,
+      "volatilidad": 0.82,
       "n_dias": 15
     },
     "usdcop": {

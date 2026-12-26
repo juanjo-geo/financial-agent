@@ -1,6 +1,6 @@
 MARKET REGIME REPORT
 ------------------------------
-Generado: 2026-12-25 18:31:24
+Generado: 2026-12-26 17:30:55
 
 REGÍMENES DETECTADOS
 ------------------------------
@@ -15,7 +15,7 @@ SEÑALES BASE
 - AAPL: 0.21% | up | none
 - AMZN: 1.36% | up | low
 - BRENT: 0.34% | up | none
-- BTC: 0.55% | up | none
+- BTC: -0.95% | down | none
 - BTC_VOLUME: 6.91% | up | high
 - COPPER: -0.84% | down | none
 - DXY: -0.25% | down | none

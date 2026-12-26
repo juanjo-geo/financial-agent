@@ -1,14 +1,14 @@
 {
-  "fecha": "2026-12-25",
-  "generado_en": "2026-12-25 18:31:27",
-  "score": 60,
+  "fecha": "2026-12-26",
+  "generado_en": "2026-12-26 17:30:58",
+  "score": 61,
   "label": "Senales claras",
   "color": "#2563EB",
   "narrative": "Las senales son legibles: regimen LATERAL con sesgo Mixto. Existen algunas contradicciones entre componentes que moderan la conviccion.",
   "componentes": {
     "claridad_regimen": {
-      "pts": 12.5,
-      "desc": "Regimen LATERAL (confianza +50pts)",
+      "pts": 16.0,
+      "desc": "Regimen LATERAL (confianza +64pts)",
       "max": 25
     },
     "conviccion_senales": {
@@ -17,8 +17,8 @@
       "max": 20
     },
     "coherencia_pred": {
-      "pts": 20.0,
-      "desc": "Conf. calibrada media 8.0/10 (3 activos)",
+      "pts": 17.5,
+      "desc": "Conf. calibrada media 7.0/10 (1 activos)",
       "max": 25
     },
     "senales_compuestas": {
@@ -27,8 +27,8 @@
       "max": 15
     },
     "estabilidad_macro": {
-      "pts": 13.0,
-      "desc": "Regime change 14/100 (Estable)",
+      "pts": 13.2,
+      "desc": "Regime change 12/100 (Estable)",
       "max": 15
     }
   }
