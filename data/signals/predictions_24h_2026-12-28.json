@@ -1,0 +1,106 @@
+{
+  "fecha": "2026-12-28",
+  "generado_en": "2026-12-28 22:09:41",
+  "predicciones": {
+    "brent": {
+      "direccion_24h": "Lateral",
+      "magnitud_esperada": "Leve",
+      "confianza": 3,
+      "confianza_calibrada": 6,
+      "razon": "La tendencia de 7d (-0.13%/dia) es negativa y apunta a movimiento lateral o consolidacion.",
+      "_slope_pct_dia": -0.1255,
+      "_momentum_pct": -0.4072,
+      "_trend_score": -0.251,
+      "_momentum_score": -0.204,
+      "_signal_score": 0.3,
+      "_total_score": -0.062,
+      "_n_puntos_7d": 8,
+      "_calibration_factor": 2.1009,
+      "_weights_used": {
+        "trend": 0.3738,
+        "momentum": 0.31,
+        "signals": 0.3162
+      }
+    },
+    "btc": {
+      "direccion_24h": "Alcista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 6,
+      "confianza_calibrada": 7,
+      "razon": "La tendencia de 7d (+1.48%/dia) es positiva y apunta a continuacion alcista.",
+      "_slope_pct_dia": 1.4837,
+      "_momentum_pct": -1.2127,
+      "_trend_score": 2.967,
+      "_momentum_score": -0.606,
+      "_signal_score": 0.8,
+      "_total_score": 1.174,
+      "_n_puntos_7d": 8,
+      "_calibration_factor": 1.2165,
+      "_weights_used": {
+        "trend": 0.3738,
+        "momentum": 0.31,
+        "signals": 0.3162
+      }
+    },
+    "dxy": {
+      "direccion_24h": "Lateral",
+      "magnitud_esperada": "Leve",
+      "confianza": 3,
+      "confianza_calibrada": 6,
+      "razon": "El movimiento de hoy (+0.3%) no sugiere una ruptura de rango clara en las proximas 24h.",
+      "_slope_pct_dia": 0.0064,
+      "_momentum_pct": 0.2638,
+      "_trend_score": 0.013,
+      "_momentum_score": 0.132,
+      "_signal_score": 0.0,
+      "_total_score": 0.046,
+      "_n_puntos_7d": 8,
+      "_calibration_factor": 2.1009,
+      "_weights_used": {
+        "trend": 0.3738,
+        "momentum": 0.31,
+        "signals": 0.3162
+      }
+    },
+    "usdcop": {
+      "direccion_24h": "Alcista",
+      "magnitud_esperada": "Moderada",
+      "confianza": 4,
+      "confianza_calibrada": 5,
+      "razon": "La presion COP (Alcista USD/COP) junto al sesgo (Mixto) sugieren continuacion alcista en el par.",
+      "_slope_pct_dia": -0.2397,
+      "_momentum_pct": 0.9655,
+      "_trend_score": -0.479,
+      "_momentum_score": 0.483,
+      "_signal_score": 1.5,
+      "_total_score": 0.445,
+      "_n_puntos_7d": 8,
+      "_calibration_factor": 1.2165,
+      "_weights_used": {
+        "trend": 0.3738,
+        "momentum": 0.31,
+        "signals": 0.3162
+      }
+    },
+    "gold": {
+      "direccion_24h": "Bajista",
+      "magnitud_esperada": "Leve",
+      "confianza": 7,
+      "confianza_calibrada": 7,
+      "razon": "El momentum actual (-1.4% hoy) podria sostener la presion bajista en el corto plazo.",
+      "_slope_pct_dia": 0.0375,
+      "_momentum_pct": -1.4236,
+      "_trend_score": 0.075,
+      "_momentum_score": -0.712,
+      "_signal_score": -0.5,
+      "_total_score": -0.351,
+      "_n_puntos_7d": 8,
+      "_calibration_factor": 0.973,
+      "_weights_used": {
+        "trend": 0.3738,
+        "momentum": 0.31,
+        "signals": 0.3162
+      }
+    }
+  }
+}

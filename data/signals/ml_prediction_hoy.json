@@ -1,11 +1,11 @@
 {
-  "generado_en": "2026-12-27 17:56:14",
-  "fecha": "2026-12-27",
+  "generado_en": "2026-12-28 22:09:47",
+  "fecha": "2026-12-28",
   "direccion": "Bajista",
   "valor_pred": -1,
   "probabilidades": {
-    "-1": 0.5046,
-    "1": 0.4954
+    "-1": 0.5006,
+    "1": 0.4994
   },
   "confianza_ml": 1,
   "cv_accuracy": 0.5332,

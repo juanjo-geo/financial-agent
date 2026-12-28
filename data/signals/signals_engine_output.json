@@ -3,34 +3,37 @@
     "riesgo_macro": "Bajo",
     "sesgo_mercado": "Mixto",
     "presion_inflacionaria": "Neutral",
-    "presion_cop": "Neutral",
+    "presion_cop": "Alcista USD/COP",
     "conviccion": 8
   },
   "scores_internos": {
-    "riesgo_score": -0.6,
-    "sesgo_risk_on": 2.0,
-    "sesgo_risk_off": 1.0,
-    "inflacion_score": 0.2,
-    "cop_score": 0.5,
-    "conviccion_razon": "6 indicador(es) con movimiento significativo"
+    "riesgo_score": -0.5,
+    "sesgo_risk_on": 1.5,
+    "sesgo_risk_off": 1.5,
+    "inflacion_score": -0.3,
+    "cop_score": 2.5,
+    "conviccion_razon": "7 indicador(es) con movimiento significativo"
   },
   "factores": {
     "riesgo": {
-      "btc_up": -0.3,
+      "gold_down": -0.5,
+      "btc_weak": 0.3,
       "sp500_up": -0.3
     },
     "inflacion": {
+      "gold_down": -0.5,
       "silver_down": -0.3,
       "news_petroleo_alta": 0.5
     },
     "cop": {
-      "dxy_mild_down": -0.5,
+      "dxy_mild": 0.5,
+      "usdcop_up": 1.0,
       "news_colombia_alta": 1.0
     },
     "sesgo": {
-      "btc": "Risk-on +1 (BTC +1.8%)",
+      "btc": "Risk-off +1 (BTC -1.7%)",
       "sp500": "Risk-on +1 (SP500 +0.7%)",
-      "gold": "Risk-off +0.5 (Oro +0.4%)",
+      "gold": "Risk-on +0.5 (Oro -1.9%)",
       "news": "Risk-off +0.5 (noticias apetito_riesgo)"
     }
   },
@@ -38,21 +41,21 @@
     "inflacion": 1,
     "dolar": 3,
     "cripto": 3,
-    "petroleo": 3,
     "colombia": 3,
+    "petroleo": 3,
     "apetito_riesgo": 3
   },
   "variaciones_mercado": {
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
-    "brent": -0.34,
-    "btc": 1.3229,
+    "brent": -0.4072,
+    "btc": -1.2127,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
-    "dxy": -0.2539,
+    "dxy": 0.2638,
     "eurusd": -0.4272004358978313,
     "global_inflation_proxy": 0.0,
-    "gold": 0.2719,
+    "gold": -1.4236,
     "googl": 1.6667244074483507,
     "meta": 0.8074003702988811,
     "msft": 0.96676745696868,
@@ -62,20 +65,20 @@
     "silver": -3.5728611223828968,
     "sp500": 0.7433295908440843,
     "tsla": 0.2452289053218746,
-    "usdcop": 0.0,
+    "usdcop": 0.9655,
     "wti": 12.515168936486138
   },
   "variaciones_ajustadas": {
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
-    "brent": -0.479468,
-    "btc": 1.8360529099999998,
+    "brent": -0.57423344,
+    "btc": -1.6504846999999998,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
-    "dxy": -0.35804978,
+    "dxy": 0.37201075999999994,
     "eurusd": -0.4272004358978313,
     "global_inflation_proxy": 0.0,
-    "gold": 0.36135509999999993,
+    "gold": -1.8919644,
     "googl": 1.6667244074483507,
     "meta": 0.8074003702988811,
     "msft": 0.96676745696868,
@@ -85,12 +88,12 @@
     "silver": -3.5728611223828968,
     "sp500": 0.7433295908440843,
     "tsla": 0.2452289053218746,
-    "usdcop": 0.0,
+    "usdcop": 1.1599517000000001,
     "wti": 12.515168936486138
   },
   "multiplicadores_activos": {
     "brent": 1.4102,
-    "btc": 1.3879,
+    "btc": 1.361,
     "dxy": 1.4102,
     "usdcop": 1.2014,
     "gold": 1.329
