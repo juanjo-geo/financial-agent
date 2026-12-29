@@ -1,43 +1,43 @@
 {
-  "fecha": "2026-12-28",
-  "generado_en": "2026-12-28 22:09:10",
-  "regime": "CRISIS",
+  "fecha": "2026-12-29",
+  "generado_en": "2026-12-29 19:45:59",
+  "regime": "INFLACIONARIO",
   "scores": {
-    "INFLACIONARIO": 30,
+    "INFLACIONARIO": 45,
     "RISK-ON": 10,
     "CRISIS": 44,
     "LATERAL": 40
   },
-  "confianza": 4,
+  "confianza": 1,
   "drivers": [
-    "GOLD en caida",
-    "Volatilidad alta en BRENT, BTC"
+    "Brent +0.50%/dia",
+    "DXY +0.05%/dia"
   ],
-  "descripcion": "El mercado exhibe comportamiento de aversion al riesgo generalizada. Multiples activos registran caidas simultaneas, lo que sugiere un episodio de desapalancamiento o shock de liquidez.",
+  "descripcion": "El mercado muestra señales de presion inflacionaria. El petroleo y los metales preciosos registran tendencias alcistas que suelen preceder incrementos en expectativas de inflacion.",
   "trend_summary": {
     "brent": {
-      "avg_pct_dia": 0.447,
-      "volatilidad": 1.706,
+      "avg_pct_dia": 0.497,
+      "volatilidad": 1.65,
       "n_dias": 15
     },
     "btc": {
-      "avg_pct_dia": 0.347,
-      "volatilidad": 2.338,
+      "avg_pct_dia": 0.324,
+      "volatilidad": 2.364,
       "n_dias": 15
     },
     "dxy": {
-      "avg_pct_dia": 0.029,
-      "volatilidad": 0.291,
+      "avg_pct_dia": 0.053,
+      "volatilidad": 0.305,
       "n_dias": 15
     },
     "gold": {
-      "avg_pct_dia": -0.322,
-      "volatilidad": 0.81,
+      "avg_pct_dia": -0.491,
+      "volatilidad": 0.794,
       "n_dias": 15
     },
     "usdcop": {
-      "avg_pct_dia": -0.063,
-      "volatilidad": 0.594,
+      "avg_pct_dia": -0.066,
+      "volatilidad": 0.595,
       "n_dias": 15
     }
   },
