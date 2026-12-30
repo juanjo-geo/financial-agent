@@ -7,19 +7,17 @@
     "conviccion": 8
   },
   "scores_internos": {
-    "riesgo_score": 0.6,
+    "riesgo_score": -0.8,
     "sesgo_risk_on": 1.5,
-    "sesgo_risk_off": 2.5,
+    "sesgo_risk_off": 0.5,
     "inflacion_score": -1.8,
-    "cop_score": 2.5,
+    "cop_score": 3.5,
     "conviccion_razon": "7 indicador(es) con movimiento significativo"
   },
   "factores": {
     "riesgo": {
       "gold_down": -0.5,
-      "btc_drop": 1.0,
-      "sp500_up": -0.3,
-      "dxy_up": 0.4
+      "sp500_up": -0.3
     },
     "inflacion": {
       "brent_weak": -1.5,
@@ -28,11 +26,11 @@
       "news_petroleo_alta": 0.5
     },
     "cop": {
-      "dxy_up": 1.5,
+      "dxy_mild": 0.5,
+      "usdcop_direct_up": 2.0,
       "news_colombia_alta": 1.0
     },
     "sesgo": {
-      "btc": "Risk-off +2 (BTC -3.4%)",
       "sp500": "Risk-on +1 (SP500 +0.7%)",
       "gold": "Risk-on +0.5 (Oro -2.1%)",
       "news": "Risk-off +0.5 (noticias apetito_riesgo)"
@@ -50,10 +48,10 @@
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
     "brent": -1.0572,
-    "btc": -2.5121,
+    "btc": 0.4903,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
-    "dxy": 0.4043,
+    "dxy": 0.1573,
     "eurusd": -0.4272004358978313,
     "global_inflation_proxy": 0.0,
     "gold": -1.5959,
@@ -66,17 +64,17 @@
     "silver": -3.5728611223828968,
     "sp500": 0.7433295908440843,
     "tsla": 0.2452289053218746,
-    "usdcop": -0.1734,
+    "usdcop": 1.9912,
     "wti": 12.515168936486138
   },
   "variaciones_ajustadas": {
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
     "brent": -1.4908634399999998,
-    "btc": -3.4189681000000003,
+    "btc": 0.6516087,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
-    "dxy": 0.57014386,
+    "dxy": 0.22182445999999997,
     "eurusd": -0.4272004358978313,
     "global_inflation_proxy": 0.0,
     "gold": -2.1209511,
@@ -89,12 +87,12 @@
     "silver": -3.5728611223828968,
     "sp500": 0.7433295908440843,
     "tsla": 0.2452289053218746,
-    "usdcop": -0.20832276,
+    "usdcop": 2.39222768,
     "wti": 12.515168936486138
   },
   "multiplicadores_activos": {
     "brent": 1.4102,
-    "btc": 1.361,
+    "btc": 1.329,
     "dxy": 1.4102,
     "usdcop": 1.2014,
     "gold": 1.329
