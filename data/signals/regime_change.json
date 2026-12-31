@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-30",
-  "generado_en": "2026-12-30 19:14:02",
-  "score": 24.4,
+  "fecha": "2026-12-31",
+  "generado_en": "2026-12-31 19:40:22",
+  "score": 25.0,
   "nivel": "Estable",
   "tipo_cambio": "Gradual",
   "alerta": false,
@@ -10,9 +10,9 @@
     {
       "dimension": "presion_inflacionaria",
       "dimension_label": "Presion Inflacionaria",
-      "de": "Alcista",
+      "de": "Neutral",
       "a": "Bajista",
-      "score_parcial": 10.3,
+      "score_parcial": 12.73,
       "peso_dimension": 20
     },
     {
@@ -20,33 +20,32 @@
       "dimension_label": "Presion COP",
       "de": "Neutral",
       "a": "Alcista USD/COP",
-      "score_parcial": 10.0,
+      "score_parcial": 8.18,
       "peso_dimension": 20
     }
   ],
-  "descripcion": "Se observa una transicion gradual en el regimen macro: Presion Inflacionaria transita de Alcista hacia Bajista. Las senales presentan direcciones contradictorias. El movimiento es moderado; seguimiento recomendado en proximas sesiones.",
+  "descripcion": "Se observa una transicion gradual en el regimen macro: Presion Inflacionaria transita de Neutral hacia Bajista. Las senales presentan direcciones contradictorias. El movimiento es moderado; seguimiento recomendado en proximas sesiones.",
   "scores_por_dim": {
     "sesgo_mercado": 2.73,
     "riesgo_macro": 1.36,
-    "presion_inflacionaria": 10.3,
-    "presion_cop": 10.0
+    "presion_inflacionaria": 12.73,
+    "presion_cop": 8.18
   },
   "recientes": {
     "sesgo_mercado": 0.0,
     "riesgo_macro": 0.0,
-    "presion_inflacionaria": -0.667,
+    "presion_inflacionaria": -1.0,
     "presion_cop": 1.0
   },
   "baselines": {
     "sesgo_mercado": -0.182,
     "riesgo_macro": 0.091,
-    "presion_inflacionaria": 0.364,
-    "presion_cop": 0.0
+    "presion_inflacionaria": 0.273,
+    "presion_cop": 0.182
   },
   "n_dias_analizados": 14,
   "series": {
     "sesgo_mercado": [
-      "Mixto",
       "Risk-on",
       "Risk-on",
       "Mixto",
@@ -59,6 +58,7 @@
       "Mixto",
       "Mixto",
       "Mixto",
+      "Mixto",
       "Mixto"
     ],
     "riesgo_macro": [
@@ -66,8 +66,8 @@
       "Bajo",
       "Bajo",
       "Bajo",
-      "Bajo",
       "Medio",
+      "Bajo",
       "Bajo",
       "Bajo",
       "Bajo",
@@ -81,7 +81,6 @@
       "Alcista",
       "Alcista",
       "Alcista",
-      "Alcista",
       "Neutral",
       "Alcista",
       "Bajista",
@@ -90,11 +89,11 @@
       "Neutral",
       "Neutral",
       "Neutral",
+      "Bajista",
       "Bajista",
       "Bajista"
     ],
     "presion_cop": [
-      "Favorable COP",
       "Neutral",
       "Neutral",
       "Neutral",
@@ -105,6 +104,7 @@
       "Neutral",
       "Neutral",
       "Neutral",
+      "Alcista USD/COP",
       "Alcista USD/COP",
       "Alcista USD/COP",
       "Alcista USD/COP"
