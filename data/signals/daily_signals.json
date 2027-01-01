@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-31",
-  "generado_en": "2026-12-31 19:40:22",
+  "fecha": "2027-01-01",
+  "generado_en": "2027-01-01 19:36:31",
   "senales": {
     "riesgo_macro": "Bajo",
     "sesgo_mercado": "Mixto",
@@ -17,10 +17,10 @@
   "scores_internos": {
     "riesgo_score": -0.1,
     "sesgo_risk_on": 1.5,
-    "sesgo_risk_off": 2.5,
+    "sesgo_risk_off": 1.5,
     "inflacion_score": -1.8,
     "cop_score": 2.5,
-    "conviccion_razon": "7 indicador(es) con movimiento significativo"
+    "conviccion_razon": "6 indicador(es) con movimiento significativo"
   },
   "factores": {
     "riesgo": {
@@ -40,7 +40,6 @@
       "news_colombia_alta": 1.0
     },
     "sesgo": {
-      "btc": "Risk-off +1 (BTC -1.7%)",
       "sp500": "Risk-on +1 (SP500 +0.7%)",
       "gold": "Risk-on +0.5 (Oro -2.1%)",
       "dxy": "Risk-off +1 (DXY +0.6%)",
@@ -59,10 +58,10 @@
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
     "brent": -1.0572,
-    "btc": -1.2814,
+    "btc": -0.5132,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
-    "dxy": 0.4563,
+    "dxy": 0.4582,
     "eurusd": -0.4272004358978313,
     "global_inflation_proxy": 0.0,
     "gold": -1.5959,
@@ -75,15 +74,15 @@
     "silver": -3.5728611223828968,
     "sp500": 0.7433295908440843,
     "tsla": 0.2452289053218746,
-    "usdcop": 0.0265,
+    "usdcop": 0.0178,
     "wti": 12.515168936486138
   },
   "ml_prediccion": {
     "direccion_btc_manana": "Bajista",
     "confianza_ml": 1,
     "probabilidades": {
-      "-1": 0.5006,
-      "1": 0.4994
+      "-1": 0.5005,
+      "1": 0.4995
     },
     "cv_accuracy_modelo": 53.3,
     "modelo": "RandomForest-Binary",

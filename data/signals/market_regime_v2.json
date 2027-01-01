@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-31",
-  "generado_en": "2026-12-31 19:40:22",
+  "fecha": "2027-01-01",
+  "generado_en": "2027-01-01 19:36:32",
   "regime": "LATERAL",
   "scores": {
     "INFLACIONARIO": 25,
@@ -15,28 +15,28 @@
   "descripcion": "El mercado no muestra una direccion clara. Los movimientos de precio son contenidos y sin tendencia definida, lo que indica consolidacion o espera de un catalizador.",
   "trend_summary": {
     "brent": {
-      "avg_pct_dia": 0.049,
-      "volatilidad": 1.384,
-      "n_dias": 12
+      "avg_pct_dia": -0.016,
+      "volatilidad": 1.429,
+      "n_dias": 11
     },
     "btc": {
-      "avg_pct_dia": -0.105,
-      "volatilidad": 2.036,
+      "avg_pct_dia": -0.219,
+      "volatilidad": 2.011,
       "n_dias": 14
     },
     "dxy": {
-      "avg_pct_dia": 0.06,
-      "volatilidad": 0.258,
+      "avg_pct_dia": 0.077,
+      "volatilidad": 0.275,
       "n_dias": 14
     },
     "gold": {
-      "avg_pct_dia": -0.549,
-      "volatilidad": 0.68,
-      "n_dias": 12
+      "avg_pct_dia": -0.569,
+      "volatilidad": 0.706,
+      "n_dias": 11
     },
     "usdcop": {
-      "avg_pct_dia": 0.135,
-      "volatilidad": 0.761,
+      "avg_pct_dia": 0.147,
+      "volatilidad": 0.758,
       "n_dias": 14
     }
   },

@@ -9,10 +9,10 @@
   "scores_internos": {
     "riesgo_score": -0.1,
     "sesgo_risk_on": 1.5,
-    "sesgo_risk_off": 2.5,
+    "sesgo_risk_off": 1.5,
     "inflacion_score": -1.8,
     "cop_score": 2.5,
-    "conviccion_razon": "7 indicador(es) con movimiento significativo"
+    "conviccion_razon": "6 indicador(es) con movimiento significativo"
   },
   "factores": {
     "riesgo": {
@@ -32,7 +32,6 @@
       "news_colombia_alta": 1.0
     },
     "sesgo": {
-      "btc": "Risk-off +1 (BTC -1.7%)",
       "sp500": "Risk-on +1 (SP500 +0.7%)",
       "gold": "Risk-on +0.5 (Oro -2.1%)",
       "dxy": "Risk-off +1 (DXY +0.6%)",
@@ -51,10 +50,10 @@
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
     "brent": -1.0572,
-    "btc": -1.2814,
+    "btc": -0.5132,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
-    "dxy": 0.4563,
+    "dxy": 0.4582,
     "eurusd": -0.4272004358978313,
     "global_inflation_proxy": 0.0,
     "gold": -1.5959,
@@ -67,20 +66,20 @@
     "silver": -3.5728611223828968,
     "sp500": 0.7433295908440843,
     "tsla": 0.2452289053218746,
-    "usdcop": 0.0265,
+    "usdcop": 0.0178,
     "wti": 12.515168936486138
   },
   "variaciones_ajustadas": {
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
-    "brent": -1.4925549599999999,
-    "btc": -1.6672295400000001,
+    "brent": -1.4941407599999998,
+    "btc": -0.67208672,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
-    "dxy": 0.6442043399999999,
+    "dxy": 0.64757406,
     "eurusd": -0.4272004358978313,
     "global_inflation_proxy": 0.0,
-    "gold": -2.13180322,
+    "gold": -2.14153821,
     "googl": 1.6667244074483507,
     "meta": 0.8074003702988811,
     "msft": 0.96676745696868,
@@ -90,14 +89,14 @@
     "silver": -3.5728611223828968,
     "sp500": 0.7433295908440843,
     "tsla": 0.2452289053218746,
-    "usdcop": 0.0309679,
+    "usdcop": 0.02110724,
     "wti": 12.515168936486138
   },
   "multiplicadores_activos": {
-    "brent": 1.4118,
-    "btc": 1.3011,
-    "dxy": 1.4118,
-    "usdcop": 1.1686,
-    "gold": 1.3358
+    "brent": 1.4133,
+    "btc": 1.3096,
+    "dxy": 1.4133,
+    "usdcop": 1.1858,
+    "gold": 1.3419
   }
 }

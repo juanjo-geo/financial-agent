@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-31",
-  "generado_en": "2026-12-31 19:40:24",
+  "fecha": "2027-01-01",
+  "generado_en": "2027-01-01 19:36:32",
   "score": 59,
   "label": "Senales claras",
   "color": "#2563EB",
@@ -18,7 +18,7 @@
     },
     "coherencia_pred": {
       "pts": 22.5,
-      "desc": "Conf. calibrada media 9.0/10 (4 activos)",
+      "desc": "Conf. calibrada media 9.0/10 (3 activos)",
       "max": 25
     },
     "senales_compuestas": {
@@ -27,8 +27,8 @@
       "max": 15
     },
     "estabilidad_macro": {
-      "pts": 11.2,
-      "desc": "Regime change 25/100 (Estable)",
+      "pts": 11.9,
+      "desc": "Regime change 21/100 (Estable)",
       "max": 15
     }
   }
