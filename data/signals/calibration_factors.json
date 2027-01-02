@@ -1,7 +1,7 @@
 {
-  "fecha": "2027-01-01",
-  "generado_en": "2027-01-01 19:36:33",
-  "total_predicciones": 1836,
+  "fecha": "2027-01-02",
+  "generado_en": "2027-01-02 18:02:25",
+  "total_predicciones": 1841,
   "bandas": {
     "1-3": {
       "n": 352,
@@ -12,18 +12,18 @@
       "suficientes_datos": true
     },
     "4-6": {
-      "n": 965,
-      "acierto_real": 0.6674,
+      "n": 967,
+      "acierto_real": 0.668,
       "acierto_esperado": 0.55,
-      "factor": 1.2134,
+      "factor": 1.2146,
       "status": "Subconfiado",
       "suficientes_datos": true
     },
     "7-8": {
-      "n": 326,
-      "acierto_real": 0.684,
+      "n": 329,
+      "acierto_real": 0.6869,
       "acierto_esperado": 0.7,
-      "factor": 0.9772,
+      "factor": 0.9813,
       "status": "Bien calibrado",
       "suficientes_datos": true
     },

@@ -1,25 +1,25 @@
 {
-  "fecha": "2027-01-01",
-  "generado_en": "2027-01-01 19:37:05",
+  "fecha": "2027-01-02",
+  "generado_en": "2027-01-02 18:03:26",
   "predicciones": {
     "brent": {
       "direccion_24h": "Bajista",
       "magnitud_esperada": "Moderada",
       "confianza": 8,
       "confianza_calibrada": 8,
-      "razon": "La tendencia de 7d (-1.16%/dia) es negativa y apunta a presion bajista.",
-      "_slope_pct_dia": -1.156,
+      "razon": "La tendencia de 7d (-1.26%/dia) es negativa y apunta a presion bajista.",
+      "_slope_pct_dia": -1.2639,
       "_momentum_pct": -1.0572,
-      "_trend_score": -2.312,
+      "_trend_score": -2.528,
       "_momentum_score": -0.529,
       "_signal_score": -0.9,
-      "_total_score": -1.312,
-      "_n_puntos_7d": 5,
-      "_calibration_factor": 0.9772,
+      "_total_score": -1.393,
+      "_n_puntos_7d": 4,
+      "_calibration_factor": 0.9813,
       "_weights_used": {
-        "trend": 0.3732,
-        "momentum": 0.3098,
-        "signals": 0.317
+        "trend": 0.3736,
+        "momentum": 0.3093,
+        "signals": 0.3171
       }
     },
     "btc": {
@@ -27,19 +27,19 @@
       "magnitud_esperada": "Leve",
       "confianza": 4,
       "confianza_calibrada": 5,
-      "razon": "La tendencia de 7d (-0.22%/dia) es negativa y apunta a movimiento lateral o consolidacion.",
-      "_slope_pct_dia": -0.2223,
-      "_momentum_pct": -0.5132,
-      "_trend_score": -0.445,
-      "_momentum_score": -0.257,
+      "razon": "La tendencia de 7d (-0.42%/dia) es negativa y apunta a movimiento lateral o consolidacion.",
+      "_slope_pct_dia": -0.4209,
+      "_momentum_pct": -0.2957,
+      "_trend_score": -0.842,
+      "_momentum_score": -0.148,
       "_signal_score": 0.8,
-      "_total_score": 0.008,
+      "_total_score": -0.107,
       "_n_puntos_7d": 8,
-      "_calibration_factor": 1.2134,
+      "_calibration_factor": 1.2146,
       "_weights_used": {
-        "trend": 0.3732,
-        "momentum": 0.3098,
-        "signals": 0.317
+        "trend": 0.3736,
+        "momentum": 0.3093,
+        "signals": 0.3171
       }
     },
     "dxy": {
@@ -48,18 +48,18 @@
       "confianza": 5,
       "confianza_calibrada": 6,
       "razon": "La tendencia de 7d (+0.22%/dia) es positiva y apunta a movimiento lateral o consolidacion.",
-      "_slope_pct_dia": 0.2182,
+      "_slope_pct_dia": 0.2199,
       "_momentum_pct": 0.4582,
-      "_trend_score": 0.436,
+      "_trend_score": 0.44,
       "_momentum_score": 0.229,
       "_signal_score": 0.0,
-      "_total_score": 0.234,
+      "_total_score": 0.235,
       "_n_puntos_7d": 8,
-      "_calibration_factor": 1.2134,
+      "_calibration_factor": 1.2146,
       "_weights_used": {
-        "trend": 0.3732,
-        "momentum": 0.3098,
-        "signals": 0.317
+        "trend": 0.3736,
+        "momentum": 0.3093,
+        "signals": 0.3171
       }
     },
     "usdcop": {
@@ -68,18 +68,18 @@
       "confianza": 7,
       "confianza_calibrada": 7,
       "razon": "La tendencia de 7d (+0.48%/dia) es positiva y apunta a continuacion alcista.",
-      "_slope_pct_dia": 0.4802,
+      "_slope_pct_dia": 0.4776,
       "_momentum_pct": 0.0178,
-      "_trend_score": 0.96,
+      "_trend_score": 0.955,
       "_momentum_score": 0.009,
       "_signal_score": 1.5,
-      "_total_score": 0.837,
+      "_total_score": 0.835,
       "_n_puntos_7d": 8,
-      "_calibration_factor": 0.9772,
+      "_calibration_factor": 0.9813,
       "_weights_used": {
-        "trend": 0.3732,
-        "momentum": 0.3098,
-        "signals": 0.317
+        "trend": 0.3736,
+        "momentum": 0.3093,
+        "signals": 0.3171
       }
     },
     "gold": {
@@ -87,19 +87,19 @@
       "magnitud_esperada": "Moderada",
       "confianza": 8,
       "confianza_calibrada": 8,
-      "razon": "La tendencia de 7d (-0.63%/dia) es negativa y apunta a presion bajista.",
-      "_slope_pct_dia": -0.6333,
+      "razon": "La tendencia de 7d (-0.91%/dia) es negativa y apunta a presion bajista.",
+      "_slope_pct_dia": -0.9108,
       "_momentum_pct": -1.5959,
-      "_trend_score": -1.267,
+      "_trend_score": -1.822,
       "_momentum_score": -0.798,
       "_signal_score": -0.8,
-      "_total_score": -0.973,
-      "_n_puntos_7d": 5,
-      "_calibration_factor": 0.9772,
+      "_total_score": -1.181,
+      "_n_puntos_7d": 4,
+      "_calibration_factor": 0.9813,
       "_weights_used": {
-        "trend": 0.3732,
-        "momentum": 0.3098,
-        "signals": 0.317
+        "trend": 0.3736,
+        "momentum": 0.3093,
+        "signals": 0.3171
       }
     }
   }

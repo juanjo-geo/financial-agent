@@ -1,5 +1,5 @@
 {
-  "generado_en": "2027-01-01 19:37:12",
+  "generado_en": "2027-01-02 18:03:37",
   "modelo": "RandomForest-Binary",
   "lag_days": 5,
   "forward_days": 2,

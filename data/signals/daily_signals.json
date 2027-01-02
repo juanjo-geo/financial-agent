@@ -1,6 +1,6 @@
 {
-  "fecha": "2027-01-01",
-  "generado_en": "2027-01-01 19:36:31",
+  "fecha": "2027-01-02",
+  "generado_en": "2027-01-02 18:02:22",
   "senales": {
     "riesgo_macro": "Bajo",
     "sesgo_mercado": "Mixto",
@@ -15,7 +15,7 @@
     "cierre_ejecutivo": "El entorno macro parece moderadamente estable en esta sesion, sin senales que apunten a una disrupcion significativa en los mercados. La apreciacion del dolar frente al peso podria generar presion adicional sobre importaciones y deuda externa colombiana. Las senales presentan una conviccion 8/10, por lo que la narrativa descrita parece robusta con la informacion disponible hoy."
   },
   "scores_internos": {
-    "riesgo_score": -0.1,
+    "riesgo_score": -0.4,
     "sesgo_risk_on": 1.5,
     "sesgo_risk_off": 1.5,
     "inflacion_score": -1.8,
@@ -25,7 +25,6 @@
   "factores": {
     "riesgo": {
       "gold_down": -0.5,
-      "btc_weak": 0.3,
       "sp500_up": -0.3,
       "dxy_up": 0.4
     },
@@ -58,7 +57,7 @@
     "aapl": 0.2124786682260483,
     "amzn": 1.3625717977542284,
     "brent": -1.0572,
-    "btc": -0.5132,
+    "btc": -0.2957,
     "btc_volume": 6.905670382853171,
     "copper": -0.8442967317160367,
     "dxy": 0.4582,

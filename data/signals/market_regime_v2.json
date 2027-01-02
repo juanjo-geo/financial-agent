@@ -1,41 +1,42 @@
 {
-  "fecha": "2027-01-01",
-  "generado_en": "2027-01-01 19:36:32",
-  "regime": "LATERAL",
+  "fecha": "2027-01-02",
+  "generado_en": "2027-01-02 18:02:23",
+  "regime": "CRISIS",
   "scores": {
     "INFLACIONARIO": 25,
     "RISK-ON": 0,
-    "CRISIS": 44,
-    "LATERAL": 80
+    "CRISIS": 72,
+    "LATERAL": 60
   },
-  "confianza": 36,
+  "confianza": 12,
   "drivers": [
-    "4/5 activos sin tendencia definida"
+    "BTC, GOLD en caida",
+    "Volatilidad alta en BTC"
   ],
-  "descripcion": "El mercado no muestra una direccion clara. Los movimientos de precio son contenidos y sin tendencia definida, lo que indica consolidacion o espera de un catalizador.",
+  "descripcion": "El mercado exhibe comportamiento de aversion al riesgo generalizada. Multiples activos registran caidas simultaneas, lo que sugiere un episodio de desapalancamiento o shock de liquidez.",
   "trend_summary": {
     "brent": {
-      "avg_pct_dia": -0.016,
-      "volatilidad": 1.429,
-      "n_dias": 11
+      "avg_pct_dia": -0.121,
+      "volatilidad": 1.458,
+      "n_dias": 10
     },
     "btc": {
-      "avg_pct_dia": -0.219,
-      "volatilidad": 2.011,
+      "avg_pct_dia": -0.468,
+      "volatilidad": 1.775,
       "n_dias": 14
     },
     "dxy": {
-      "avg_pct_dia": 0.077,
-      "volatilidad": 0.275,
+      "avg_pct_dia": 0.093,
+      "volatilidad": 0.29,
       "n_dias": 14
     },
     "gold": {
-      "avg_pct_dia": -0.569,
-      "volatilidad": 0.706,
-      "n_dias": 11
+      "avg_pct_dia": -0.519,
+      "volatilidad": 0.722,
+      "n_dias": 10
     },
     "usdcop": {
-      "avg_pct_dia": 0.147,
+      "avg_pct_dia": 0.148,
       "volatilidad": 0.758,
       "n_dias": 14
     }

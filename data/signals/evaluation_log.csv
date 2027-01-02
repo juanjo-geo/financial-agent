@@ -1835,3 +1835,8 @@ fecha,indicador,direccion_predicha,cambio_real,acerto,confianza_predicha
 2027-01-01,dxy,Lateral,0.4563,1,5
 2027-01-01,usdcop,Alcista,0.0265,1,7
 2027-01-01,gold,Bajista,-1.5959,1,9
+2027-01-02,brent,Bajista,-1.0572,1,8
+2027-01-02,btc,Lateral,-0.5132,1,4
+2027-01-02,dxy,Lateral,0.4582,1,5
+2027-01-02,usdcop,Alcista,0.0178,1,7
+2027-01-02,gold,Bajista,-1.5959,1,8
